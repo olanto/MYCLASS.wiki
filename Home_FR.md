@@ -3,9 +3,8 @@
 
 ### Historique
 
-La première version du projet date de 2003 ([doc2003](http://srv3.olanto.org/download/documentation/categ_wipo_icic03.pdf)). Ddepuis cette date, il a été régulièrement améliorer pour pouvoir traiter des jeux d'entrainement (30 millions de documents) et des classifications (70'000 classes) de plus en plus volumineuses. il a été principalement utilisé dans le domaine de la classification des brevets par L'OMPI (voir [springer2011](https://link.springer.com/chapter/10.1007/978-3-642-19231-9_12)).
+La première version du projet date de 2003 ([doc2003](http://srv3.olanto.org/download/documentation/categ_wipo_icic03.pdf)). Depuis cette date, il a été régulièrement amélioré pour pouvoir traiter des jeux d'entrainement (30 millions de documents) et des classifications (70'000 classes) de plus en plus volumineuses. il a été principalement utilisé dans le domaine de la classification des brevets par L'OMPI (voir [springer2011](https://link.springer.com/chapter/10.1007/978-3-642-19231-9_12)). MYCLASS a été aussi en compétition dans les conférences CLEF ([clefguyot2010](http://srv3.olanto.org/download/documentation/CLEF2010wn-CLEF-IP-GuyotEt2010.pdf))([clefpiroi2010](http://srv3.olanto.org/download/documentation/CLEF2010wn-CLEF-IP-PiroiEt2010.pdf))
 
-## Projet
 Ce projet a pour objectifs:
 *  D'automatiser la classification de texte
 *  De créer des environnements interactifs pour les classifications hiérarchiques
