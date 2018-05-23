@@ -3,7 +3,7 @@
 
 ### Historique
 
-La première version du projet date de 2003 ([doc2003](srv3.olanto.org/download/documentation/categ_wipo_icic03.pdf))et depuis cette date, il a été régulièrement améliorer pour pouvoir traiter des jeux d'entrainement (30 millions de documents) et des classifications (70'000 classes) de plus en plus volumineuses. il a été principalement utilisé dans le domaine de la classification des brevets par L'OMPI.
+La première version du projet date de 2003 ([doc2003](http://srv3.olanto.org/download/documentation/categ_wipo_icic03.pdf))et depuis cette date, il a été régulièrement améliorer pour pouvoir traiter des jeux d'entrainement (30 millions de documents) et des classifications (70'000 classes) de plus en plus volumineuses. il a été principalement utilisé dans le domaine de la classification des brevets par L'OMPI.
 
 ## Projet
 Ce projet a pour objectifs:
