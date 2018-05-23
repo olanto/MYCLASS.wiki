@@ -4,7 +4,7 @@
 ### Historique
 
 La première version du projet date de 2003 ([doc2003](http://srv3.olanto.org/download/documentation/categ_wipo_icic03.pdf)). Depuis cette date, il a été régulièrement amélioré pour pouvoir traiter des jeux d'entrainement (30 millions de documents) et des classifications (70'000 classes) de plus en plus volumineuses. il a été principalement utilisé dans le domaine de la classification des brevets par L'OMPI (voir [springer2011](https://link.springer.com/chapter/10.1007/978-3-642-19231-9_12)). MYCLASS a été aussi en compétition dans les conférences CLEF ([clefguyot2010](http://srv3.olanto.org/download/documentation/CLEF2010wn-CLEF-IP-GuyotEt2010.pdf))([clefpiroi2010](http://srv3.olanto.org/download/documentation/CLEF2010wn-CLEF-IP-PiroiEt2010.pdf)).
-Ces dernières années ont privilégié la performance et la qualité de l'entrainement. De nouvelles perspectives sont ouvertes en utilisant la traduction automatique afin de n'avoir qu'un classifieur dans une langue pivot voir ([wipo2017](http://srv3.olanto.org/download/documentation/AutomaticCategorization2017.pdf)) et ([wipo2018](http://srv3.olanto.org/download/documentation/IPCCAT_ICSDV_2018.pdf)).
+Ces dernières années ont privilégié la performance et la qualité de l'entrainement. De nouvelles perspectives sont ouvertes en utilisant la traduction automatique afin de n'avoir qu'un classifieur dans une langue pivot voir ([wipo2017](http://srv3.olanto.org/download/documentation/AutomaticCategorization2017.pdf)) et ([wipo2018](http://srv3.olanto.org/download/documentation/IPCCAT_ICSDV_2018.pdf)). Le classifieur a aussi été utiliser dans des projets avec Reuter et DowJones. 
 
 Ce projet a pour objectifs:
 *  D'automatiser la classification de texte
