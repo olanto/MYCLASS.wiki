@@ -1,31 +1,43 @@
-# Olanto MYCLASS 
-### [Table des matières](Content_FR)
+This page must be translated into English  (or review).
+Use  French pages model.
+Thank you for your contributions
 
-### Historique
-Lors ...
-## Projet
-Ce projet a pour objectifs:
-*  D'automatiser la classification de texte
-*  De créer des environnements interactifs pour les classifications hiérarchiques
-*  D'être une solution prête à l'emploi dans le domaine de la classification de brevets.
-*  De créer une référence pour la performance et l'efficacité pour l'entrainement et le déploiement
+# Olanto MYCLASS
 
-### Qui peut utiliser ces outils?
-*  L'étudiant désirant compléter ses connaissances sur les outils de classification
-*  L'enseignant désirant expérimenter ce type de classifieur
-*  Le professionnel indépendant voulant explorer les possibilités de la classification automatique
-*  Une organisation voulant explorer et mettre en place la classification automatique dans ses processus
+### [Contents](Content_EN)
 
-### Comment contribuer à ce projet?
-* En installant et en utilisant ces outils
-* En ajoutant des informations dans ce wiki pour faciliter l'utilisation de ces outils
-* en traduisant ces pages dans d'autres langues
-* en proposant des nouvelles fonctionnalités ou des nouveaux outils dans l'installation de base
-* en ajoutant de nouvelles ressources (corpus de test) dans github sous votre compte.
+### Historic
+During ...
 
-### Comment commencer?
-* Je veux installer les outils [>> Installer](How_to_install_FR) 
-* Je veux tester les outils [>> Utiliser](How_to_use_FR) 
-* Je veux contribuer [>> Contribuer](How_to_contribute_FR) 
+## Project
+This project aims to:
+*  To facilitate the installation of the classification tools.
+*  Create a classification environment for train and test.
+*  To introduce students to classification technology.
+*  To be a ready-to-use solution in the field of patent classification.
+
+### Who can use these tools?
+*  Students who wish to complete their knowledge of classification tools
+*  Teachers wishing to experience this kind of classifier
+*  The independent professional wanting to explore the possibilities of these tools
+*  An organization willing to explore and implement automatic classification in its processes
+
+### How to contribute to this project?
+* By installing and using these tools
+* By adding information in this wiki to facilitate the use of these tools
+* translating these pages in other languages
+* by offering new features or new tools in the basic installation
+* adding new resources (corpus for test) in github under your account.
+
+### How to start?
+* I want to install the tools to install  [>> Install](How_to_install_EN) 
+* I want to test the tools [>> Use](How_to_use_EN) 
+* I want to contribute [>> Contribute](How_to_contribute_EN) 
+
+
+ 
+
+
+
 
 
