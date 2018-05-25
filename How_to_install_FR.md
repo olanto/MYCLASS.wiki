@@ -14,9 +14,9 @@ myCLASS est un moteur de classification. Il ne possède donc pas d'interface gra
 
 - MYCLASS contient: 
 
---  config le dossier de configuration
---  prog le dossier des projets java
---  ToUnZipIntoMYCLASS_MODEL le dossier des données des exemples (à dézipper)
+-  config le dossier de configuration
+-  prog le dossier des projets java
+-  ToUnZipIntoMYCLASS_MODEL le dossier des données des exemples (à dézipper)
 
 L'installation simplifiée consiste à mettre
 
