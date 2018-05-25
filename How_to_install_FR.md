@@ -12,7 +12,7 @@ myCLASS est un moteur de classification. Il ne possède donc pas d'interface gra
 
 - télécharger ou cloner la ressource [MYCLASS from Github](https://github.com/olanto/MYCLASS)
 
-- MYCLASS contient: 
+MYCLASS contient les dossiers suivant: 
 
 -  config le dossier de configuration
 -  prog le dossier des projets java
@@ -30,8 +30,9 @@ pour Linux:
 
 Par défaut, les exemples sont configurés pour ces chemins.
 
+Finalement, il faut importer les projets du dossier prog dans l'environnement de développement.
 
-- importer le projet dans l'IDE
+
 
 
 
