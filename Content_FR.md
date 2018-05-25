@@ -5,6 +5,6 @@
 * [Installation](How_to_install_FR) 
 
 **Exemples**
-* [first](How_to_first_FR)
+* [first](How_to_use_FR)
 
 
