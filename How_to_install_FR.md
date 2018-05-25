@@ -34,7 +34,7 @@ Finalement, il faut importer les projets du dossier prog dans l'environnement de
 
 ![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/myclassinnetbeans.png)
 
-Prêt pour expérimenter!
+Prêt pour expérimenter!   [>> Utiliser](how_to_use_EN)
 
 
 
