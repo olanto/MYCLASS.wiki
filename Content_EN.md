@@ -6,6 +6,6 @@
 * [Installation](How_to_install_EN) 
 
 **Examples**
-* [first](How_to_first_EN)
+* [first](How_to_use_EN)
 
 
