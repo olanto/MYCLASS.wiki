@@ -8,6 +8,34 @@ myCLASS est un moteur de classification. Il ne possède donc pas d'interface gra
 - avoir installer le JDK de java (minimun version 7)
 - avoir installer un IDE (NetBeans ou Eclipse)
 
+**resource**
+
+- télécharger ou cloner la ressource [MYCLASS from Github](https://github.com/olanto/MYCLASS)
+
+- MYCLASS contient: 
+
+--  config le dossier de configuration
+--  prog le dossier des projets java
+--  ToUnZipIntoMYCLASS_MODEL le dossier des données des exemples (à dézipper)
+
+L'installation simplifiée consiste à mettre
+
+pour Windows:
+- C:/MYCLASS
+- C:/MYCLASS_MODEL
+
+pour Linux:
+- /home/olanto/MYCLASS
+- /home/olanto/MYCLASS_MODEL
+
+Par défaut, les exemples sont configurés pour ces chemins.
+
+
+- importer le projet dans l'IDE
+
+
+
+
 
 
 
