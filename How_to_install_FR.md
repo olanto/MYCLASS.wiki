@@ -32,9 +32,9 @@ Par défaut, les exemples sont configurés pour ces chemins.
 
 Finalement, il faut importer les projets du dossier prog dans l'environnement de développement.
 
-![Ready to experiment](https://github.com/olanto/EDUCATION/imageMYCLASS/myclassinnetbeans.png)
+![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/image/virtualboxstart.png)
 
-
+https://github.com/olanto/EDUCATION/blob/master/image/virtualboxstart.png
 
 
 
