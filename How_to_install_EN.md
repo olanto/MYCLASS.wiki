@@ -1,16 +1,16 @@
 This page must be translated into English (or reviewed). Use French pages model. Thank you for your contributions
 
-** Manage the environment **
+**Manage the environment**
 
 
 myCLASS is a classification engine. It does not have a graphical interface of its own. To adapt and create training corpuses, you have to program. Our choice is to use a programming environment to test, train and integrate the classifier into a WebService. The whole project is written in java.
 
-** prerequisite **
+**prerequisite**
 
 - have installed the java JDK  (minimum version 7)
 - have an IDE installed (NetBeans or Eclipse)
 
-** resource **
+**resource**
 
 - download or clone the resource [MYCLASS from Github](https://github.com/olanto/MYCLASS)
 
