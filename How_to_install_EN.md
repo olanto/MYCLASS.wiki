@@ -36,4 +36,4 @@ Finally, you have to import projects from the prog folder into the development e
 
 ![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/myclassinnetbeans.png)
 
-Ready to experiment!
+Ready to experiment!  [>> Use](how_to_use_EN)
