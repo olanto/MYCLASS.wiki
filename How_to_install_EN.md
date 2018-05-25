@@ -34,6 +34,6 @@ By default, the examples are configured for these paths.
 
 Finally, you have to import projects from the prog folder into the development environment.
 
-! [Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/myclassinnetbeans.png)
+![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/myclassinnetbeans.png)
 
 Ready to experiment!
