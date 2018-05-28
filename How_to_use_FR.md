@@ -1,4 +1,3 @@
-
 *Un premier exemple: détection des langues*
 
 Pour notre premier exemple, nous allons construire un classifieur qui détecte la langue d'un document (ou d'une phrase). Ce cas est simple car les documents sont classés avec un seul symbole (Mono-classement) etle classement est défini par un seul niveau.
