@@ -27,14 +27,23 @@ Chaque document est séparé par une ligne qui commence et se termine avec la s�
 Exemple de fichier documents:
 
 _####CS1#####_
+
 _o podmínkách a pravidlech přijetí Bulharské republiky a Rumunska do Evropské unie._
+
 _#####DA1#####_
+
 _om vilkårene og de nærmere bestemmelser for optagelse af Republikken Bulgarien og Rumænien i den Europæiske Union._
+
 _#####DE1#####_
+
 _über die Bedingungen und Einzelheiten der Aufnahme der Republik Bulgarien und Rumäniens in die Europäische Union._
+
 _#####EL1#####_
+
 _σχετικά με τους όρους και τις λεπτομέρειες της προσχώρησης της Δημοκρατίας της Βουλγαρίας και της Ρουμανίας στην Ευρωπαϊκή Ένωση._
+
 _#####EN1#####_
+
 _..._
 
 ***Format cat***
@@ -47,9 +56,13 @@ IDDOC CLASS1 CLASS2 ... CLASSn
 Exemple de fichier catalogue:
 
 _CS1	CS_
+
 _DA1	DA_
+
 _DE1	DE_
+
 _EL1	EL_
+
 _EN1	EN_
 
 
