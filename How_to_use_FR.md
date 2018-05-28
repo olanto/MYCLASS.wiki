@@ -66,6 +66,9 @@ _EL1	EL_
 _EN1	EN_
 
 
+**Choix du corpus d'entrainement**
+
+Comme source, nous avons choisi un extrait de 1000 phrases du DGT2014 (corpora of the european committee (see: https://ec.europa.eu/jrc/en/language-technologies/dgt-translation-memory (link is external)) containing 85 million sentences from 24 languages)
 
 
 
