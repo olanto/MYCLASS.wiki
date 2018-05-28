@@ -22,13 +22,13 @@ Le corpus d'entrainement est défini par:
 
 Cette séparation permet de manipuler les catalogues indépendamment des documents.
 
-**Les documents**
+### Les documents
 
 Le classifieur pour apprendre à prédire la langue d'une phrase doit posséder des exmples de phrases pour chaque langue.
 
 Nous avons établi un format pour le corpus de documents (.mflf Many FiLe Format). Ce format permet de rendre compact l'ensemble des documents (en effet si chaque document se trouve dans un fichier séparé, le temps d'accès et le volume de stockage va considérablement augmenter. Il faut compter 10ms pour ouvrir un fichier sur un disque. Les corpus peuvent avoir plusieurs millions de documents.
 
-***Format mflf***
+### Format mflf
 
 Chaque document est séparé par une ligne qui commence et se termine avec la séquece de caratère #####. Le texte entre les deux séquences est l'identifiant du document.
 
@@ -54,7 +54,7 @@ _#####EN1#####_
 
 _..._
 
-***Format cat***
+### Format cat
 
 Le catalogue détermine la classe du documents (ou les classes).
 Chaque ligne décrit le classement d'un document avec la forme suivante:
@@ -74,7 +74,7 @@ _EL1	EL_
 _EN1	EN_
 
 
-**Choix du corpus d'entrainement et préparation**
+### Choix du corpus d'entrainement et préparation
 
 Comme source du corpus d'entrainement, nous avons choisi un extrait de 1000 phrases du DGT2014 (corpora of the european committee (voir [DGT2014](https://ec.europa.eu/jrc/en/language-technologies/dgt-translation-memory)) containing 85 million sentences from 24 languages).
 
