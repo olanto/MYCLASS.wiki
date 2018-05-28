@@ -1,10 +1,7 @@
 
-**Un premier exemple: détection des langues**
+*Un premier exemple: détection des langues*
 
-Pour notre premier exemple, nous allons examiner un cas simple:
-
-- les documents sont classés avec un seul symbole (Mono-classement).
-- le classement est défini par un seul niveau.
+Pour notre premier exemple, nous allons construire un classifieur qui détecte la langue d'un document (ou d'une phrase). Ce cas est simple car les documents sont classés avec un seul symbole (Mono-classement) etle classement est défini par un seul niveau.
 
 **Le corpus d'entrainement**
 
@@ -66,11 +63,13 @@ _EL1	EL_
 _EN1	EN_
 
 
-**Choix du corpus d'entrainement**
+**Choix du corpus d'entrainement et préparation**
 
-Comme source, nous avons choisi un extrait de 1000 phrases du DGT2014 (corpora of the european committee (voir [DGT2014](https://ec.europa.eu/jrc/en/language-technologies/dgt-translation-memory)) containing 85 million sentences from 24 languages)
+Comme source du corpus d'entrainement, nous avons choisi un extrait de 1000 phrases du DGT2014 (corpora of the european committee (voir [DGT2014](https://ec.europa.eu/jrc/en/language-technologies/dgt-translation-memory)) containing 85 million sentences from 24 languages).
 
-(voir [DGT2014 ](https://ec.europa.eu/jrc/en/language-technologies/dgt-translation-memory))
+La construction du corpus nécessite toujours un travail d'adaptation au format .mflf et .cat
+
+Dans le dossier
 
 
 
