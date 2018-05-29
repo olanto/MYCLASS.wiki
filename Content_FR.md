@@ -5,6 +5,15 @@
 * [Installation](How_to_install_FR) 
 
 **Exemples**
-* [first](How_to_use_FR)
+* [un exemple pour commencer](How_to_use_FR)
+
+**Annexe**
+* [Paramètres d'indexation](Indexing_annexe)
+* [Définition des mots (token)](Token_annexe)
+* [Paramètres d'entrainement et de test](Token_annexe)
+
+
+
+
 
 
