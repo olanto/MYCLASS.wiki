@@ -98,11 +98,11 @@ Pour indexer le corpus, nous utilisons le même indexeur que celui de MYCAT (le 
 
 En ouvrant le projet `myclass` dans votre IDE. vous trouverez le code associé à notre exemple dans le package `org.olanto.demo.langdetect_word`. Trois classes sont utilisées pour l'indexation:
 
-- ConfigurationForCat : Paramètrage de l'indexation
+- `ConfigurationForCat `: Paramètrage de l'indexation
 
-- TokenCatNative : Définit la notion de mot
+- `TokenCatNative `: Définit la notion de mot
 
-- CreateIndexForCat: Programme réalisant l'indexation
+- `CreateIndexForCat`: Programme réalisant l'indexation
 
 
 
