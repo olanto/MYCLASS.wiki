@@ -35,11 +35,8 @@ Chaque document est séparé par une ligne qui commence et se termine avec la s�
 Exemple de fichier documents:
 
 `####CS1#####`
-
 `o podmínkách a pravidlech přijetí Bulharské republiky a Rumunska do Evropské unie.`
-
 `#####DA1#####`
-
 `om vilkårene og de nærmere bestemmelser for optagelse af Republikken Bulgarien og Rumænien i den Europæiske Union.`
 
 `#####DE1#####`
