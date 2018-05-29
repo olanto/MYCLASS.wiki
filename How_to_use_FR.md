@@ -35,8 +35,11 @@ Chaque document est séparé par une ligne qui commence et se termine avec la s�
 Exemple de fichier documents:
 
 `####CS1#####`
+
 `o podmínkách a pravidlech přijetí Bulharské republiky a Rumunska do Evropské unie.`
+
 `#####DA1#####`
+
 `om vilkårene og de nærmere bestemmelser for optagelse af Republikken Bulgarien og Rumænien i den Europæiske Union.`
 
 `#####DE1#####`
@@ -58,15 +61,15 @@ IDDOC CLASS1 CLASS2 ... CLASSn
 
 Exemple de fichier catalogue:
 
-_CS1	CS_
+`CS1	CS`
 
-_DA1	DA_
+`DA1	DA`
 
-_DE1	DE_
+`DE1	DE`
 
-_EL1	EL_
+`EL1	EL`
 
-_EN1	EN_
+`...`
 
 
 ### Choix du corpus d'entrainement et préparation
@@ -75,8 +78,18 @@ Comme source du corpus d'entrainement, nous avons choisi un extrait de 1000 phra
 
 La construction du corpus nécessite toujours un travail d'adaptation au format .mflf et .cat
 
-Dans le dossier
+Dans le dossier `MYCLASS_MODEL\sample\langdetect` contient les catalogues et le corpus pour la suite de travail.
 
+## L'indexation des documents
 
+L'entrainement du réseaux de neurones se fait sur un corpus de document qui est indexé.
 
+L'indexation permet d'organiser le plus efficacement la structure linguistique (le texte) en une structure numérique. Dans notre cas, nous utilisons des BOW (Bag Of Words), litéralement des sacs de mots. Chaque mot du documents est remplacés par l'identifiant du mot et le nombre d'occurence dans le document. On peut aussi effectuer des traitements supplémentaires:
 
+- Eliminer les mots outils (le, la, une, ...) qui non pas de pouvoir classifiant en général. Sauf dans notre cas particulier, en effet ils sont un bon marqueur pour la détection des langues.
+
+- Lemmatiser les mots: Chercher la racine du mot. (global, globlalement, globalisation, ...). Ceci permet de rassembler sous un seul terme plusieurs forme du même concept.
+
+- Filter par le nombre d'occurences minimun et maximun dans tous le corpus.
+
+Pour indexer le corpus, nous utilisons le même indexeur que celui de MYCAT (le code de l'indexeur peut être chargé 
