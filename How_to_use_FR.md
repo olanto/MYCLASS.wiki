@@ -88,8 +88,21 @@ L'indexation permet d'organiser le plus efficacement la structure linguistique (
 
 - Eliminer les mots outils (le, la, une, ...) qui non pas de pouvoir classifiant en général. Sauf dans notre cas particulier, en effet ils sont un bon marqueur pour la détection des langues.
 
+- En définissant la notion de "mot" lors de l'indexation. Doit-on conserver les majuscules, les chiffres, …?
+
 - Lemmatiser les mots: Chercher la racine du mot. (global, globlalement, globalisation, ...). Ceci permet de rassembler sous un seul terme plusieurs forme du même concept.
 
 - Filter par le nombre d'occurences minimun et maximun dans tous le corpus.
 
-Pour indexer le corpus, nous utilisons le même indexeur que celui de MYCAT (le code de l'indexeur peut être chargé 
+Pour indexer le corpus, nous utilisons le même indexeur que celui de MYCAT (le code de l'indexeur peut être [ici](https://github.com/olanto/MYCAT).
+
+En ouvrant le projet `myclass` dans votre IDE. vous trouverez le code associé à notre exemple dans le package `org.olanto.demo.langdetect_word`. Trois classes sont utilisées pour l'indexation:
+
+- ConfigurationForCat : Paramètrage de l'indexation
+
+- TokenCatNative : Définit la notion de mot
+
+- CreateIndexForCat: Programme réalisant l'indexation
+
+
+
