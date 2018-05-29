@@ -1,16 +1,10 @@
-public class ConfigurationForCat implements IdxInit {
+# public class ConfigurationForCat ...
 
- public ConfigurationForCat() {
 
- }
 
- // permatent constant for this index
+## permatent constant for this index
 
- @Override
-
- public void InitPermanent() {
-
- // words and docs implementation
+### words and docs implementation
 
  DOC_MAXBIT = 18;
 
@@ -26,7 +20,7 @@ public class ConfigurationForCat implements IdxInit {
 
  OBJ_IMPLEMENTATION = implementationMode.FAST;
 
- // number of object storage = 2^OBJ_PW2
+###  number of object storage = 2^OBJ_PW2
 
  OBJ_PW2 = 0; ///0=>1,1=>2,2=>4,3=>8,4=>16
 
@@ -34,9 +28,7 @@ public class ConfigurationForCat implements IdxInit {
 
  OBJ_STORE_ASYNC = false;
 
- IDX_DONTINDEXTHIS = SenseOS.getMYCLASS_ROOT() 
-
-+ "MYCLASS_MODEL/config/dontindexthiswords_EMPTY.txt"; // list of stop words
+ IDX_DONTINDEXTHIS = SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/config/dontindexthiswords_EMPTY.txt"; // list of stop words
 
  IDX_WITHDOCBAG = true;
 
@@ -68,7 +60,7 @@ public class ConfigurationForCat implements IdxInit {
 
  ACTUAL_LANGUAGE = "_EN"; // Stemming definition
 
- /* desactivate this parameter */
+### desactivate this parameter 
 
  IdxConstant.MODE_RANKING = RankingMode.NO;
 
@@ -76,14 +68,9 @@ public class ConfigurationForCat implements IdxInit {
 
  IDX_MARKER = false;
 
- }
+## configuration for the processing
 
- //configuration for the processing
-
- @Override
- public void InitConfiguration() {
-
- // folder and files
+### folder and files
 
  COMLOG_FILE = SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/data/langdetect/common.log";
 
@@ -101,7 +88,7 @@ public class ConfigurationForCat implements IdxInit {
 
  SetObjectStoreRoot(root0, 0);
 
-// cache parameter for indexing
+### cache parameter for indexing
 
  CACHE_IMPLEMENTATION_INDEXING = implementationMode.FAST;
 
@@ -112,7 +99,3 @@ public class ConfigurationForCat implements IdxInit {
  IDX_CACHE_COUNT = 2 * (int) MEGA;
 
  IDX_RESERVE = WORD_NFIRSTOFDOC + 4 * KILO;
-
- }
-
-}
