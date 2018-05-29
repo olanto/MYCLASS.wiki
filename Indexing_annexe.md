@@ -1,39 +1,53 @@
 public class ConfigurationForCat implements IdxInit {
 
     public ConfigurationForCat() {
+
     }
 
-    /**
-     * permatent constant for this index
-     */
+    // permatent constant for this index
+
     @Override
+
     public void InitPermanent() {
 
         // words and docs implementation
+
         DOC_MAXBIT = 18;
+
         WORD_MAXBIT = 20;
+
         DOC_MAX = (int) Math.pow(2, DOC_MAXBIT);  // recompute
+
         WORD_MAX = (int) Math.pow(2, WORD_MAXBIT); // recompute
 
         WORD_IMPLEMENTATION = implementationMode.FAST;
+
         DOC_IMPLEMENTATION = implementationMode.FAST;
+
         OBJ_IMPLEMENTATION = implementationMode.FAST;
 
         // number of object storage  = 2^OBJ_PW2
-        OBJ_PW2 = 0;  ///0=>1,1=>2,2=>4,3=>8,4=>16
-        OBJ_NB = (int) Math.pow(2, OBJ_PW2);  ///0=>1,1=>2,2=>4,
-        OBJ_STORE_ASYNC = false;
 
+        OBJ_PW2 = 0;  ///0=>1,1=>2,2=>4,3=>8,4=>16
+
+        OBJ_NB = (int) Math.pow(2, OBJ_PW2);  ///0=>1,1=>2,2=>4,
+
+        OBJ_STORE_ASYNC = false;
 
         IDX_DONTINDEXTHIS = SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/config/dontindexthiswords_EMPTY.txt";  // list of stop words
 
         IDX_WITHDOCBAG = true;
+
         IDX_MORE_INFO = false;
+
         IDX_SAVE_POSITION = false;
 
         DOC_SIZE_NAME = 12;  // max size for document name
+
         WORD_MINOCCKEEP = 4;  // keep words occuring more than this number
+
         WORD_MAXOCCDOCKEEP = 100;  // keep words occuring less than this number in o/oo (per 1000)
+
         WORD_NFIRSTOFDOC = 600; // keep only the first n words
 
         IDX_MFLF_ENCODING = "UTF-8"; //.mflf encoding IDX_MFLF_ENCODING = "ISO-8859-1";
