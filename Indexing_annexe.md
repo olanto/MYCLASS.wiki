@@ -34,7 +34,9 @@ public class ConfigurationForCat implements IdxInit {
 
         OBJ_STORE_ASYNC = false;
 
-        IDX_DONTINDEXTHIS = SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/config/dontindexthiswords_EMPTY.txt";  // list of stop words
+        IDX_DONTINDEXTHIS = SenseOS.getMYCLASS_ROOT() 
+
++ "MYCLASS_MODEL/config/dontindexthiswords_EMPTY.txt";  // list of stop words
 
         IDX_WITHDOCBAG = true;
 
