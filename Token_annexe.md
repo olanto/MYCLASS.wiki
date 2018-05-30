@@ -1,6 +1,6 @@
 # public class Tokenization...
 
-## next: method to define what is a toke
+## next: method to define what is a token
 
     public final void next(DoParse a) {
  
@@ -12,11 +12,11 @@
 
     while (!(Character.isLetter((char) c)) && (c != EOF)) { 
  
-        c = a.in.read();  // find next char
+         c = a.in.read();  // find next char
  
- a.poschar++; // add one the position
+          a.poschar++; // add one the position
  
- }
+    }
  
  a.cw.setLength(0); // reset the p
  
