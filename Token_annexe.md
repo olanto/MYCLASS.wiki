@@ -1,26 +1,13 @@
- public final void next(DoParse a) {
+ `public final void next(DoParse a) {`
  
- int c = 0;
+ `int c = 0;`
  
- char r;
+ `char r;`
  
- try {
+ `try {`
  
  
- while (!(Character.isLetter((char) c)) && (c != EOF)) { // skip non letter
- 
-// if ((char) c == '<') { // skip tag
-
-// while ((c != EOF) && ((char) c != '>')) {
-
-// c = a.in.read();
-
-// a.poschar++;
-
-// }
-
-// }
-
+ while (!(Character.isLetter((char) c)) && (c != EOF)) {
  c = a.in.read();
  
  a.poschar++;
