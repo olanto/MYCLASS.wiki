@@ -7,9 +7,12 @@ public final void next(DoParse a) {
 int c = 0; char r;
  
 try {
+
+// loop until it begin with a Letter
+
+    while (!(Character.isLetter((char) c)) && (c != EOF)) { 
  
- while (!(Character.isLetter((char) c)) && (c != EOF)) { // loop until it begin with a Letter
- c = a.in.read();  // find next char
+        c = a.in.read();  // find next char
  
  a.poschar++; // add one the position
  
