@@ -97,6 +97,9 @@
          MAX_RESPONSE: 1000
      wordmax:1048576
      init mode:NEW
+
+## init all structures
+
      init mode:NEW
      IO warning file IDX is not present:C:/MYCLASS_MODEL/data/langdetect/rootidx
      save Master String Table File for: C:/MYCLASS_MODEL/data/langdetect/WORD_dict id: ext
@@ -167,8 +170,14 @@
      START [2018/05/30 21:37:50] : load document list for wildchar expansion
      nb docs:0
      STOP [2018/05/30 21:37:50]: load document list for wildchar expansion - 0 ms
+
+## need of memory
+
      Before GC load OK: 65208576
      After GC load OK: 50930792
+
+## start first pass
+
      indexdir:C:/MYCLASS_MODEL/sample/langdetect
      C:/MYCLASS_MODEL/sample/langdetect/corpus_dgt2014.mflf:open in: UTF-8
      freeSize: (NA)  cnt:401448 actual size:0
@@ -176,6 +185,10 @@
      mean time to save a word:0.0056819315 ms
      cnt idx word 10204531 time(s)23 Kword/sec:442
      segcnt 401448
+
+
+## start second pass
+
      START [2018/05/30 21:38:08] : doc bag build
      indexdir:C:/MYCLASS_MODEL/sample/langdetect
      C:/MYCLASS_MODEL/sample/langdetect/corpus_dgt2014.mflf:open in: UTF-8
@@ -185,11 +198,17 @@
      mean time to save a word:Infinity ms
      cnt idx word 10787417 time(s)24 Kword/sec:443
      segcnt 401448
+
+## display statistic
+
      STATISTICS global:
      wordmax: 1048576, wordnow: 401448, used: 38%
      documax: 262144, docunow: 21537, used: 8%
      docIdx: 21537 docValid: 21537, valid: 100%
      totidx: 0
+
+## save and close all structures
+
      ------------------------------------------------------------
      - WORDS TABLE STAT                                         -
      ------------------------------------------------------------
@@ -280,5 +299,9 @@
      INFOS: CLOSE Common Log File ---------------------------------------------------------
      mai 30, 2018 9:38:11 PM org.olanto.idxvli.IdxConstant closeLogger
      INFOS: CLOSE Detail Log File ---------------------------------------------------------
+
+
+## duration
+
      BUILD SUCCESSFUL (total time: 31 seconds)
      
