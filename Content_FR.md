@@ -10,7 +10,7 @@
 **Annexe**
 * [Paramètres d'indexation](Indexing_annexe)
 * [Définition des mots (token)](Token_annexe)
-* [Paramètres d'entrainement et de test](Token_annexe)
+* [Paramètres d'entrainement et de test](Training_annexe)
 
 
 
