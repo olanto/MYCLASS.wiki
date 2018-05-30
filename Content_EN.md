@@ -11,4 +11,4 @@
 **Annexe**
 * [Indexing parameters](Indexing_annexe)
 * [Token definition](Token_annexe)
-* [Training and Test parameters](Token_annexe)
+* [Training and Test parameters](Training_annexe)
