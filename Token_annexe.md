@@ -1,20 +1,21 @@
- `public final void next(DoParse a) {`
+# public class Tokenization...
+
+## next: method to define what is a toke
+
+public final void next(DoParse a) {
  
- `int c = 0;`
+int c = 0; char r;
  
- `char r;`
+try {
  
- `try {`
+ while (!(Character.isLetter((char) c)) && (c != EOF)) { // loop until it begin with a Letter
+ c = a.in.read();  // find next char
  
- 
- while (!(Character.isLetter((char) c)) && (c != EOF)) {
- c = a.in.read();
- 
- a.poschar++;
+ a.poschar++; // add one the position
  
  }
  
- a.cw.setLength(0);
+ a.cw.setLength(0); // reset the p
  
  r = (char) c;
  
