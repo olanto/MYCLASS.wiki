@@ -121,25 +121,15 @@ La création de la structure de l'index se fait lors du premier lancement du pro
 Nous avons vu plus haut que le programme `CreateIndexForCat` va effectuer l'indexation.
 
     public static void main(String[] args) {
-
-        id = new IdxStructure("NEW", new ConfigurationForCat());  // build a new structure
-        
+        id = new IdxStructure("NEW", new ConfigurationForCat());  // build a new structure        
         // first pass to count words
-
         id.indexdirOnlyCount(SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/langdetect"); 
-
         id.flushIndexDoc();  //  flush buffers       
-
         // seconde pass to build BOW
-
         id.indexdirBuildDocBag(SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/langdetect");
-
-        id.flushIndexDoc();  //  flush buffers  
-    
+        id.flushIndexDoc();  //  flush buffers     
         id.Statistic.global(); //  display statistic
-
         id.close(); //  close index
-
       }
 
 
