@@ -129,10 +129,15 @@ Le log de l'indexation est un fichier assez complet [voir log de l'indexation](L
 Ces lignes donnent des statistiques sur le corpus.
 
      STATISTICS global:
-     wordmax: 1048576, **wordnow: 401448**, used: **38%**
-     documax: 262144, **docunow: 21537**, used: **8%**
+     wordmax: 1048576, wordnow: 401448, used: 38%
+     documax: 262144, docunow: 21537, used: 8%
      docIdx: 21537 docValid: 21537, valid: 100%
      totidx: 0
+
+Dans notre cas, 401448 mots différents pour 21537 documents.
+
+## Premier entrainement et test
+
 
 
 
