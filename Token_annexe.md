@@ -2,13 +2,13 @@
 
 ## next: method to define what is a toke
 
-public final void next(DoParse a) {
+    public final void next(DoParse a) {
  
-int c = 0; char r;
+    int c = 0; char r;
  
-try {
+    try {
 
-// loop until it begin with a Letter
+    // loop until it begin with a Letter
 
     while (!(Character.isLetter((char) c)) && (c != EOF)) { 
  
