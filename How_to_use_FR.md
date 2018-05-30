@@ -110,8 +110,11 @@ La structure de dossier doit exister avant l'indexation.
  
 ![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/filestructure.png)
 
+Par convention, les structures sont dans le dossier `data`.
 
+Chaque projet possède son dossier. Chaque dossier contient un dossier `sto0 `et un dossier `mnn`.
 
+La création de la structure de l'index se fait lors du premier lancement du programme. Pour vider l'index, on efface manuellement les fichiers. (ces opérations manuelles sont pour éviter des accidents qui efface un index qui a pris beaucoup de temps calcul pour être construit.
 
 ## Annexe
 * [Paramètres d'indexation](Indexing_annexe)
