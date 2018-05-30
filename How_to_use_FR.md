@@ -34,23 +34,15 @@ Chaque document est séparé par une ligne qui commence et se termine avec la s�
 
 Exemple de fichier documents:
 
-`####CS1#####`
-
-`o podmínkách a pravidlech přijetí Bulharské republiky a Rumunska do Evropské unie.`
-
-`#####DA1#####`
-
-`om vilkårene og de nærmere bestemmelser for optagelse af Republikken Bulgarien og Rumænien i den Europæiske Union.`
-
-`#####DE1#####`
-
-`über die Bedingungen und Einzelheiten der Aufnahme der Republik Bulgarien und Rumäniens in die Europäische Union.`
-
-`#####EL1#####`
-
-`σχετικά με τους όρους και τις λεπτομέρειες της προσχώρησης της Δημοκρατίας της Βουλγαρίας και της Ρουμανίας στην Ευρωπαϊκή Ένωση.`
-
-`_..._`
+     ####CS1#####
+     o podmínkách a pravidlech přijetí Bulharské republiky a Rumunska do Evropské unie.
+     #####DA1#####
+     om vilkårene og de nærmere bestemmelser for optagelse af Republikken Bulgarien og Rumænien i den Europæiske Union.
+     #####DE1#####
+     über die Bedingungen und Einzelheiten der Aufnahme der Republik Bulgarien und Rumäniens in die Europäische Union.
+     #####EL1#####
+     σχετικά με τους όρους και τις λεπτομέρειες της προσχώρησης της Δημοκρατίας της Βουλγαρίας και της Ρουμανίας στην Ευρωπαϊκή Ένωση.
+     ...
 
 ### Format cat
 
