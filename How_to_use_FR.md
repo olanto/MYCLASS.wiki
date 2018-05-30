@@ -104,7 +104,7 @@ En ouvrant le projet `myclass` dans votre IDE. vous trouverez le code associé �
  
 - `CreateIndexForCat`: Programme réalisant l'indexation
 
-## Structure des dossier d'index
+### Structure des dossier d'index
 
 La structure de dossier doit exister avant l'indexation. 
  
@@ -115,6 +115,33 @@ Par convention, les structures sont dans le dossier `data`.
 Chaque projet possède son dossier. Chaque dossier contient un dossier `sto0 `et un dossier `mnn`.
 
 La création de la structure de l'index se fait lors du premier lancement du programme. Pour vider l'index, on efface manuellement les fichiers. (ces opérations manuelles sont pour éviter des accidents qui efface un index qui a pris beaucoup de temps calcul pour être construit.
+
+### Indexons notre corpus
+
+Nous avons vu plus haut que le programme `CreateIndexForCat` va effectuer l'indexation.
+
+    public static void main(String[] args) {
+
+        id = new IdxStructure("NEW", new ConfigurationForCat());  // build a new structure
+        
+        // first pass to count words
+
+        id.indexdirOnlyCount(SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/langdetect"); 
+
+        id.flushIndexDoc();  //  flush buffers       
+
+        // seconde pass to build BOW
+
+        id.indexdirBuildDocBag(SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/langdetect");
+
+        id.flushIndexDoc();  //  flush buffers  
+    
+        id.Statistic.global(); //  display statistic
+
+        id.close(); //  close index
+
+      }
+
 
 ## Annexe
 * [Paramètres d'indexation](Indexing_annexe)
