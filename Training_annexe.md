@@ -20,13 +20,20 @@
  
         // initialise the neural network ...
         Experiment x = new Experiment(
+
+             // define filename and folder to store result
                 "worddetect", // String experimentName,
                 SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/experiment/langdetect/", // String pathfileSave,
-                8, // int nbproc,
-                true, // boolean inmemory,
-                2// int categorylevel,
-                // TRAIN -- parameters for the training
-                "", // String prefix,
+
+             // define process parameter
+                8, //  number of cores ,
+                true, // store BOW in memory,
+
+             // parameters for the training
+                2,// train at this category level,
+                "", // only for this sub-class,
+
+            // parameters for the algorithm
                 5, // int repeatK,
                 1000, // float qlevel,
                 1.06f, // float add,
@@ -35,9 +42,12 @@
                 300, // float deltamin,
                 300, // float deltamax,
                 false, // boolean verbosetrain,
+
+            // parameters for the test
                 true, // boolean testtrain,
                 80, // int trainpart,
-                //TEST -- parameters for the test
+
+            // TEST -- parameters for the test
                 3, // int Nfirst,
                 true, // boolean maintest,
                 true, // boolean maintestGroupdetail,
@@ -47,7 +57,11 @@
                 false // boolean multitestOtherdetail 
                 );
         x.doIt();
+
+      // display a Confusion Matrix
       NNOneN.ConfusionMatrix(false);
-      NNOneN.explainGroup(50, true);
+
+      // display top features
+      NNOneN.explainGroup(20, true);
 
     }
