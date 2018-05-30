@@ -18,33 +18,31 @@
  
     }
  
- a.cw.setLength(0); // reset the p
+     a.cw.setLength(0); // clear the precedent token
  
- r = (char) c;
+     r = (char) c; // init with the first char
+
+     // loop until it is a Letter or a digit or hyphenate
  
- while ((Character.isLetter(r)
+      while ((Character.isLetter(r)
  
- //|| Character.isDigit(r)
+             || Character.isDigit(r)
  
- || (char) c == '-') && (c != EOF)) { // get word
+             || (char) c == '-') && (c != EOF)) { // get word
  
- a.cw.append(r);
+              a.cw.append(r);  // add to the current token
  
- c = a.in.read();
+              c = a.in.read(); // read next value
  
- a.poschar++;
+              a.poschar++; // add one the position
+
+              r = (char) c;
  
- r = (char) c;
+        }
  
- }
+         } catch (Exception e) { e.printStackTrace();}
  
- } catch (Exception e) {
- 
- e.printStackTrace();
- 
- }
- 
- a.EOFflag = (c == EOF);
+ a.EOFflag = (c == EOF); // test end of file
  
  }
  
