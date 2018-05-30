@@ -1,6 +1,6 @@
 # public class Tokenization...
 
-## next: method to define what is a token
+## next(): method to define what is a token
 
     public final void next(DoParse a) {
  
@@ -40,47 +40,24 @@
  
         }
  
-         } catch (Exception e) { e.printStackTrace();}
+        } catch (Exception e) { e.printStackTrace();}
  
- a.EOFflag = (c == EOF); // test end of file
+        a.EOFflag = (c == EOF); // test end of file
  
- }
+         }
  
+ 
+## next(): method to define what is a token
+ 
+         public final String normaliseWord(IdxStructure id, String w) {
 
- /**
+         w = w.toLowerCase();
  
- * normalised word. lower case trunc if >maxlength get a stem if actived
+         if (w.length() > WORD_MAXLENGTH) {w = w.substring(0, WORD_MAXLENGTH);}
  
- *
- 
- * @param id indexer
- 
- * @param w word to be normalised
- 
- * @return normalised word
- 
- */
- 
- @Override
- 
- public final String normaliseWord(IdxStructure id, String w) {
+         if (WORD_USE_STEMMER) {w = Stemmer.stemmingOfW(w);}
 
- w = w.toLowerCase();
+         return w;
  
- if (w.length() > WORD_MAXLENGTH) {
- 
- w = w.substring(0, WORD_MAXLENGTH);
- 
- }
- 
- if (WORD_USE_STEMMER) {
- 
- w = Stemmer.stemmingOfW(w);
- 
- }
+         }
 
- return w;
- 
- }
- 
-}
