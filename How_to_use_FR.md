@@ -120,6 +120,13 @@ Nous avons vu plus haut que le programme `CreateIndexForCat` va effectuer l'inde
         id.close(); //  close index
       }
 
+L'indexation se fait en deux passes:
+- compter les mots pour pouvoir les filtrer
+- construire les BOW pour chaque document
+
+Le log de l'indexation est un fichier assez complet [voir log de l'indexation](Log_Indexing_annexe).
+
+
 
 ## Annexe
 * [Paramètres d'indexation](Indexing_annexe)
