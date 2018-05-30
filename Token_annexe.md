@@ -47,14 +47,19 @@
          }
  
  
-## next(): method to define what is a token
- 
+## normaliseWord(): method to normalised token 
          public final String normaliseWord(IdxStructure id, String w) {
+
+         // put all char into lowercase
 
          w = w.toLowerCase();
  
+         // truncate if to long
+
          if (w.length() > WORD_MAXLENGTH) {w = w.substring(0, WORD_MAXLENGTH);}
  
+         // replace with the stem
+
          if (WORD_USE_STEMMER) {w = Stemmer.stemmingOfW(w);}
 
          return w;
