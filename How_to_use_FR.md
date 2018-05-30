@@ -53,15 +53,11 @@ IDDOC CLASS1 CLASS2 ... CLASSn
 
 Exemple de fichier catalogue:
 
-`CS1	CS`
-
-`DA1	DA`
-
-`DE1	DE`
-
-`EL1	EL`
-
-`...`
+     CS1	CS
+     DA1	DA
+     DE1	DE
+     EL1	EL
+     ...
 
 
 ### Choix du corpus d'entrainement et préparation
