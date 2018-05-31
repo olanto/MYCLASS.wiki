@@ -13,3 +13,5 @@
 * [Token definition](Token_annexe)
 * [Examine indexation log](Log_Indexing_annexe)
 * [Training and Test parameters](Training_annexe)
+* [Examine Test log](Log_Test_annexe).
+
