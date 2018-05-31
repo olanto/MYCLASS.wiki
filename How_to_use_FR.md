@@ -170,10 +170,13 @@ Finalement, nous demandons la liste des mots (features) les plus déterminantes 
       // display top features
       NNOneN.explainGroup(20, true);
 
+Le log de l'exécution du test manuel est assez complet [voir log des tests](Log_Test_annexe).
 
 ## Annexe
 * [Paramètres d'indexation](Indexing_annexe)
 * [Définition des mots (token)](Token_annexe)
+* [Examiner le log de l'indexation](Log_Indexing_annexe)
 * [Paramètres d'entrainement et de test](Training_annexe)
+* [Examiner le log des tests](Log_Test_annexe).
 
 
