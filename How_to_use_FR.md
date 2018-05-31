@@ -275,6 +275,13 @@ La ligne de résultat s'interprète comme suit:
      RO,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,98,
      STOP [2018/05/31 12:34:08]: ConfusionMatrix - 47 ms
 
+Après mise en page dans un Tableur, on obtient le résultat suivant:
+
+
+
+![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/confusionmatrix.png)
+
+
 ## build top features
      groupe, nbdoc, kw1, kw2, kw3, ...
      ---- 0 HU, nbdoc:1000,az,és,bizottság,hl,tanács,nem,következo,csatlakozás,kell,ig,szóló,egészül,vagy,vonatkozó,rendelete,hoeromu,mint,támogatás,nemzeti,melléklet
