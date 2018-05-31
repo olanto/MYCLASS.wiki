@@ -138,6 +138,36 @@ Dans notre cas, 401448 mots différents pour 21537 documents.
 
 ## Premier entrainement et test
 
+Le programme à utiliser pour faire le training et le test est `ExperimentManual`.
+L'ensemble des paramètres est décrit dans [Paramètres d'entrainement et de test](Training_annexe)
+
+
+        // define path to catalog
+        String fntrain = SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/langdetect/corpus_dgt2014.cat";
+        String fntest = SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/langdetect/EMPTY.cat";
+
+        // load catalog at the specified level (2 char codification in this case)
+        NNBottomGroup BootGroup = new NNBottomGroup(id, fntrain, fntest, 2, false, false);
+
+        // initialise the neural network ...
+        NNOneN.init(signature, BootGroup, id, NNOneN.NORMALISED, NNOneN.SDF_SQUARE);
+
+        // TEST -- parameters for the test
+                3, // int Nfirst,
+                true, // boolean maintest,
+                true, // boolean maintestGroupdetail,
+                false, // boolean maintestDocumentdetail,
+                true, // boolean multitest,
+                true, // boolean multitestGroupdetail ,
+                false // boolean multitestOtherdetail 
+
+      // display a Confusion Matrix
+      NNOneN.ConfusionMatrix(false);
+
+      // display top features
+      NNOneN.explainGroup(20, true);
+
+    }
 
 
 
