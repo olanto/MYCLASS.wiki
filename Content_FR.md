@@ -12,6 +12,8 @@
 * [Définition des mots (token)](Token_annexe)
 * [Regarder le log d'indexation](Log_Indexing_annexe)
 * [Paramètres d'entrainement et de test](Training_annexe)
+* [Examiner le log des tests](Log_Test_annexe).
+
 
 
 
