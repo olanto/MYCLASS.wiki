@@ -141,34 +141,34 @@ Dans notre cas, 401448 mots différents pour 21537 documents.
 Le programme à utiliser pour faire le training et le test est `ExperimentManual`.
 L'ensemble des paramètres est décrit dans [Paramètres d'entrainement et de test](Training_annexe)
 
+Nous définissons ici les catalogues. Le catalogue de test est vide car nous utilisons un test 80/20 à partir du catalogue d'entrainement. Nous chargeons les catalogues avec une classification sur deux caractères.
 
         // define path to catalog
         String fntrain = SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/langdetect/corpus_dgt2014.cat";
         String fntest = SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/langdetect/EMPTY.cat";
-
         // load catalog at the specified level (2 char codification in this case)
         NNBottomGroup BootGroup = new NNBottomGroup(id, fntrain, fntest, 2, false, false);
 
-        // initialise the neural network ...
-        NNOneN.init(signature, BootGroup, id, NNOneN.NORMALISED, NNOneN.SDF_SQUARE);
-
+Notre test est effectué sur les trois premières prédictions. Nous effectuons les tests en Mono classement (Maintest)
+ 
         // TEST -- parameters for the test
                 3, // int Nfirst,
                 true, // boolean maintest,
                 true, // boolean maintestGroupdetail,
                 false, // boolean maintestDocumentdetail,
-                true, // boolean multitest,
-                true, // boolean multitestGroupdetail ,
+                false, // boolean multitest,
+                false, // boolean multitestGroupdetail ,
                 false // boolean multitestOtherdetail 
+
+Notre test est complété par le calcul de matrice de confusion.
 
       // display a Confusion Matrix
       NNOneN.ConfusionMatrix(false);
 
+Finalement, nous demandons la liste des mots (features) les plus déterminantes de chaque classe.
+
       // display top features
       NNOneN.explainGroup(20, true);
-
-    }
-
 
 
 ## Annexe
