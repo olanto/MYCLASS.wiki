@@ -338,6 +338,16 @@ Il est intéressant d'examiner ce fichier si l'on veut comprendre les causes d'u
      #####EN959#####
      TPP at ‘Zaharni zavodi’ ashpond, Veliko Tarnovo, Gorna Oryahovitsa;.
 
+## résumé
+
+Nous avons vu:
+
+- comment formatter le corpus et le catalogue
+- comment indexer un corpus
+- comment faire le training et le test
+
+Dans l'exemple suivant, nous allons examiner un corpus donc le classement est hiérarchique et multi-classe
+
 
 ## Annexe
 * [Paramètres d'indexation](Indexing_annexe)
