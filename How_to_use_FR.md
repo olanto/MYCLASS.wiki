@@ -346,7 +346,7 @@ Nous avons vu:
 - comment indexer un corpus
 - comment faire le training et le test
 
-Dans l'exemple suivant, nous allons examiner un corpus donc le classement est hiérarchique et multi-classe
+Dans l'exemple suivant, nous allons examiner un corpus donc le classement est hiérarchique et multi-classe [Classification des brevets](Patent_example_FR).
 
 
 ## Annexe
