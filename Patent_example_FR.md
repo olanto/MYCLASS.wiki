@@ -16,7 +16,6 @@ Nous allons donc suivre cela.
 
 Pour ce premier test avec les brevets, nous allons utiliser un corpus publier par le wipo (pour information [alpha2003](http://www.wipo.int/classifications/ipc/en/ITsupport/Categorization/dataset/wipo-alpha-readme.html). Ce corpus est petit (70'000 documents). La classification est hiérarchique et il est multi-classe.
 
-
 Exemple de lignes du catalogue:
 
      WO015635920010809	A01B001	A01C005	E02D001	E21B025	E21B049
@@ -26,12 +25,17 @@ Exemple de lignes du catalogue:
 
 Hiérarchique signifie que la classe attribuée est décomposable en plusieurs niveaux, Dans ce cas, le symbole est sur 6 caractères. Avec les 4 niveaux suivant (pour A01B001):
 
-- Section (caractère de 1 à 1) : A
-- Classe  (caractère de 1 à 3) : A01
-- Sous-Classe  (caractère de 1 à 4) : A01B
-- Groupe principal  (caractère de 1 à 6) : A01B001
+- Section (caractère de 1 à 1) : **A**
+- Classe  (caractère de 1 à 3) : **A01**
+- Sous-Classe  (caractère de 1 à 4) : **A01B**
+- Groupe principal  (caractère de 1 à 6) : **A01B001**
 
-La signification peut être retrouvée dans la CIB3
+La signification des sections est encore valide. Mais les sous-niveaux ont pu changer dans les versions suivantes de l'iPC. Donc e corpus ne peut pas être utiliser pour la classification des brevets!
+
+Le caractère multi-classe est évident. Un document peut être associé à plusieurs classes. Par rapport, à l'algorithme d'aprentissage, le document est considéré comme un exemple valide pour chacune des classes.
+
+
+
 
 
 
