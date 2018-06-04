@@ -6,6 +6,7 @@
 
 **Exemples**
 * [un exemple pour commencer](How_to_use_FR)
+* [Classification des brevets](Patent_example_FR)
 
 **Annexe**
 * [Paramètres d'indexation](Indexing_annexe)
