@@ -100,7 +100,7 @@ By opening the `myclass` project in your IDE. you will find the code associated 
 
 The folder structure must exist before indexing.
  
-! [Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/filestructure.png)
+![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/filestructure.png)
 
 By convention, structures are in the `data` folder.
 
