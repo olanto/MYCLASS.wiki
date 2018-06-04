@@ -316,13 +316,13 @@ Dans les paramètres, nous avons indiqué que nous voulions les détails du test
 
 Nous trouvons le fichier du détail par classe avec le nombre de test effectué et la performance pour les trois premières prédictions
 
-group,tottest,in1,in2,in3,...
-     HU,204,0.99509805,0.0,0.0
-     ET,205,0.99512196,0.0,0.0
-     PL,202,1.0,0.0,0.0
-     LT,194,1.0,0.0,0.0
-     MT,187,0.9946524,0.0,0.0053475937
-     ...
+          group,tottest,in1,in2,in3,...
+          HU,204,0.99509805,0.0,0.0
+          ET,205,0.99512196,0.0,0.0
+          PL,202,1.0,0.0,0.0
+          LT,194,1.0,0.0,0.0
+          MT,187,0.9946524,0.0,0.0053475937
+          ...
 
 Nous trouvons le fichier du détail par document avec 
 
@@ -333,7 +333,7 @@ Nous trouvons le fichier du détail par document avec
 
 ![détail document](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/detaildocument.png)
 
-Il est intéressant de d'examiner ce fichier si l'on veut comprendre les causes d'une mauvaise prédiction dans notre cas le document EN959 avait une prédiction pour le DA (danois) avec un score bas (en dessous de 1000). En regardant dans le fichier d'entrainement, la phrase à classifier est composée de noms propres.
+Il est intéressant d'examiner ce fichier si l'on veut comprendre les causes d'une mauvaise prédiction dans notre cas le document EN959 avait une prédiction pour le DA (danois) avec un score bas (en dessous de 1000). En regardant dans le fichier d'entrainement, la phrase à classifier est composée de noms propres.
 
      #####EN959#####
      TPP at ‘Zaharni zavodi’ ashpond, Veliko Tarnovo, Gorna Oryahovitsa;.
