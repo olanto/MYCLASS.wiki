@@ -11,3 +11,30 @@ Nous avons décrit dans l'exemple [language détection par les mots](how_to_use_
 
 Nous allons donc suivre cela.
 
+
+## Le corpus d'entrainement
+
+Pour ce premier test avec les brevets, nous allons utiliser un corpus publier par le wipo (pour information [alpha2003](http://www.wipo.int/classifications/ipc/en/ITsupport/Categorization/dataset/wipo-alpha-readme.html). Ce corpus est petit (70'000 documents). La classification est hiérarchique et il est multi-classe.
+
+
+Exemple de lignes du catalogue:
+
+     WO015635920010809	A01B001	A01C005	E02D001	E21B025	E21B049
+     WO992646519990603	A01B001	A01M021
+     WO995513519991104	A01B001	A01B001	B25G001
+     WO990980019990304	A01B001	B25G003	B25G001	B21D053	B21D053	A01B001	E01H005
+
+Hiérarchique signifie que la classe attribuée est décomposable en plusieurs niveaux, Dans ce cas, le symbole est sur 6 caractères. Avec les 4 niveaux suivant (pour A01B001):
+
+- Section (caractère de 1 à 1) : A
+- Classe  (caractère de 1 à 3) : A01
+- Sous-Classe  (caractère de 1 à 4) : A01B
+- Groupe principal  (caractère de 1 à 6) : A01B001
+
+La signification peut être retrouvée dans la CIB3
+
+
+
+
+
+
