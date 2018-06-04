@@ -277,12 +277,14 @@ La ligne de résultat s'interprète comme suit:
 
 Après mise en page dans un Tableur, on obtient le résultat suivant:
 
-
-
 ![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/confusionmatrix.png)
 
+Les cases jaunes montrent les erreurs. Le test porte sur 20% des données qui ont été retirées du training. Les résultats sont excellents mais rappelons que les phrases testées avaient plus de 50 caractères comme tout le reste du corpus.
 
 ## build top features
+
+Cette fonctionnalité, nous donne les mots les plus valorisés lors de l'entrainement. Parmi eux, on retrouve les mots outils (stop words). D'autres mots sont aussi dans la liste, car la liste ne tient pas compte de la fréquence du mot dans le corpus.
+
      groupe, nbdoc, kw1, kw2, kw3, ...
      ---- 0 HU, nbdoc:1000,az,és,bizottság,hl,tanács,nem,következo,csatlakozás,kell,ig,szóló,egészül,vagy,vonatkozó,rendelete,hoeromu,mint,támogatás,nemzeti,melléklet
      ---- 1 ET, nbdoc:1000,bulgaaria,või,ning,kui,lk,rumeenia,euroopa,eü,lisa,artikli,aasta,mis,nõukogu,kohta,kuni,bulgaarias,alusel,suhtes,määruse,punkti
@@ -308,6 +310,33 @@ Après mise en page dans un Tableur, on obtient le résultat suivant:
      ---- 21 RO, nbdoc:537,?i,în,acord,cu,sa,care,pe,prin,sau,prezentul,pentru,catre,poate,nu,sunt,acest,consiliul,fiecare,acordul,este
 (total time: 17 seconds)
      
+## Détails du test
+
+Dans les paramètres, nous avons indiqué que nous voulions les détails du test. Le paramètrage indique que les documents doivent être placé dans le dossier `MYCLASS_MODEL\experiment\langdetect`
+
+Nous trouvons le fichier du détail par classe avec le nombre de test effectué et la performance pour les trois premières prédictions
+
+group,tottest,in1,in2,in3,...
+     HU,204,0.99509805,0.0,0.0
+     ET,205,0.99512196,0.0,0.0
+     PL,202,1.0,0.0,0.0
+     LT,194,1.0,0.0,0.0
+     MT,187,0.9946524,0.0,0.0053475937
+     ...
+
+Nous trouvons le fichier du détail par document avec 
+
+- l'identifiant du document
+- la classe attendue
+- pour les trois premières prédictions: la classe prédite et le score de la prédiction
+- la taille du BOW (sac de mots)
+
+![détail document](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/detaildocument.png)
+
+Il est intéressant de d'examiner ce fichier si l'on veut comprendre les causes d'une mauvaise prédiction dans notre cas le document EN959 avait une prédiction pour le DA (danois) avec un score bas (en dessous de 1000). En regardant dans le fichier d'entrainement, la phrase à classifier est composée de noms propres.
+
+     #####EN959#####
+     TPP at ‘Zaharni zavodi’ ashpond, Veliko Tarnovo, Gorna Oryahovitsa;.
 
 
 ## Annexe
