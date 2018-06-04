@@ -7,6 +7,7 @@
 
 **Examples**
 * [first](How_to_use_EN)
+* [Classification des brevets](Patent_example_EN)
 
 **Annexe**
 * [Indexing parameters](Indexing_annexe)
