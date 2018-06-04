@@ -345,7 +345,7 @@ We saw:
 - how to index a corpus
 - how to do the training and the test
 
-In the following example, we will examine a corpus so the classification is hierarchical and multi-class [Patent Classification](Patent_example_FR).
+In the following example, we will examine a corpus so the classification is hierarchical and multi-class [Patent Classification](Patent_example_EN).
 
 ## Annex
 * [Indexing Settings](Indexing_Appendix)
