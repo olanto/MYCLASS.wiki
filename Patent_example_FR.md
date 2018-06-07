@@ -38,6 +38,7 @@ Le caractère multi-classe est évident. Un document peut être associé à plus
 
 ### les documents
 
+Les documents sont dans un format .xml. Les parties textuelles sont l'identité du déposant, le titre et le résumé du brevet.
 
      #####WO015635920010809#####
      <record cy="WO" an="AU0100080" pn="WO015635920010809" dnum="0156359" kind="A1">
@@ -49,8 +50,46 @@ Le caractère multi-classe est évident. Un document peut être associé à plus
      </abs>
      </record>
 
-
 Dans le dossier `MYCLASS_MODEL\sample\alpha` contient les catalogues et le corpus pour la suite de travail.
+
+
+## L'indexation des documents
+
+L'entrainement du réseaux de neurones se fait sur un corpus de document qui est indexé.
+
+L'indexation permet d'organiser le plus efficacement la structure linguistique (le texte) en une structure numérique. Dans notre cas, nous utilisons des BOW (Bag Of Words), litéralement des sacs de mots. Chaque mot du documents est remplacés par l'identifiant du mot et le nombre d'occurence dans le document. On peut aussi effectuer des traitements supplémentaires:
+
+- Eliminer les mots outils (le, la, une, ...) qui non pas de pouvoir classifiant en général. Sauf dans notre cas particulier, en effet ils sont un bon marqueur pour la détection des langues.
+
+- En définissant la notion de "mot" lors de l'indexation. Doit-on conserver les majuscules, les chiffres, …?
+
+- Lemmatiser les mots: Chercher la racine du mot. (global, globlalement, globalisation, ...). Ceci permet de rassembler sous un seul terme plusieurs forme du même concept.
+
+- Filter par le nombre d'occurences minimun et maximun dans tous le corpus.
+
+Pour indexer le corpus, nous utilisons le même indexeur que celui de MYCAT (le code de l'indexeur peut être [ici](https://github.com/olanto/MYCAT)).
+
+En ouvrant le projet `myclass` dans votre IDE. vous trouverez le code associé à notre exemple dans le package `org.olanto.demo.langdetect_word`. Trois classes sont utilisées pour l'indexation:
+
+- `ConfigurationForCat `: [Paramètres d'indexation](Indexing_annexe)
+
+- `TokenCatNative `: [Définition des mots (token)](Token_annexe)
+ 
+- `CreateIndexForCat`: Programme réalisant l'indexation
+
+### Structure des dossier d'index
+
+La structure de dossier doit exister avant l'indexation. 
+ 
+![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/filestructure.png)
+
+Par convention, les structures sont dans le dossier `data`.
+
+Chaque projet possède son dossier. Chaque dossier contient un dossier `sto0 `et un dossier `mnn`.
+
+La création de la structure de l'index se fait lors du premier lancement du programme. Pour vider l'index, on efface manuellement les fichiers. (ces opérations manuelles sont pour éviter des accidents qui efface un index qui a pris beaucoup de temps calcul pour être construit.
+
+
 
 
 
