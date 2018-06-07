@@ -55,21 +55,8 @@ Dans le dossier `MYCLASS_MODEL\sample\alpha` contient les catalogues et le corpu
 
 ## L'indexation des documents
 
-L'entrainement du réseaux de neurones se fait sur un corpus de document qui est indexé.
 
-L'indexation permet d'organiser le plus efficacement la structure linguistique (le texte) en une structure numérique. Dans notre cas, nous utilisons des BOW (Bag Of Words), litéralement des sacs de mots. Chaque mot du documents est remplacés par l'identifiant du mot et le nombre d'occurence dans le document. On peut aussi effectuer des traitements supplémentaires:
-
-- Eliminer les mots outils (le, la, une, ...) qui non pas de pouvoir classifiant en général. Sauf dans notre cas particulier, en effet ils sont un bon marqueur pour la détection des langues.
-
-- En définissant la notion de "mot" lors de l'indexation. Doit-on conserver les majuscules, les chiffres, …?
-
-- Lemmatiser les mots: Chercher la racine du mot. (global, globlalement, globalisation, ...). Ceci permet de rassembler sous un seul terme plusieurs forme du même concept.
-
-- Filter par le nombre d'occurences minimun et maximun dans tous le corpus.
-
-Pour indexer le corpus, nous utilisons le même indexeur que celui de MYCAT (le code de l'indexeur peut être [ici](https://github.com/olanto/MYCAT)).
-
-En ouvrant le projet `myclass` dans votre IDE. vous trouverez le code associé à notre exemple dans le package `org.olanto.demo.langdetect_word`. Trois classes sont utilisées pour l'indexation:
+En ouvrant le projet `myclass` dans votre IDE. vous trouverez le code associé à notre exemple dans le package `org.olanto.demo.myfirst`. Trois classes sont utilisées pour l'indexation:
 
 - `ConfigurationForCat `: [Paramètres d'indexation](Indexing_annexe)
 
@@ -77,17 +64,27 @@ En ouvrant le projet `myclass` dans votre IDE. vous trouverez le code associé �
  
 - `CreateIndexForCat`: Programme réalisant l'indexation
 
-### Structure des dossier d'index
+Dans le paramétrage, nous indiquons un fichier qui contient les mots outils 
+
+       IDX_DONTINDEXTHIS = SenseOS.getMYCLASS_ROOT()+ "MYCLASS_MODEL/config/dontindexthiswords.txt";
+
+Le tokeniser est modifié pour ne pas indexer les balises mais seulement les textes.
+
+           while (!(Character.isLetter((char) c)) && (c != EOF)) {  // skip non letter
+                if ((char) c == '<') { // skip tag
+                    while ((c != EOF) && ((char) c != '>')) {
+                        c = a.in.read();
+                        a.poschar++;
+                    }
+                }
+                c = a.in.read();
+                a.poschar++;
+            }
 
 La structure de dossier doit exister avant l'indexation. 
  
-![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/filestructure.png)
+Par convention, les structures sont dans le dossier `data`. Le projet `myfirst` contient un dossier `sto0 `et un dossier `mnn`.
 
-Par convention, les structures sont dans le dossier `data`.
-
-Chaque projet possède son dossier. Chaque dossier contient un dossier `sto0 `et un dossier `mnn`.
-
-La création de la structure de l'index se fait lors du premier lancement du programme. Pour vider l'index, on efface manuellement les fichiers. (ces opérations manuelles sont pour éviter des accidents qui efface un index qui a pris beaucoup de temps calcul pour être construit.
 
 
 
