@@ -14,6 +14,8 @@ Nous allons donc suivre cela.
 
 ## Le corpus d'entrainement
 
+### le catalogue
+
 Pour ce premier test avec les brevets, nous allons utiliser un corpus publier par le wipo (pour information [alpha2003](http://www.wipo.int/classifications/ipc/en/ITsupport/Categorization/dataset/wipo-alpha-readme.html). Ce corpus est petit (70'000 documents). La classification est hiérarchique et il est multi-classe.
 
 Exemple de lignes du catalogue:
@@ -34,7 +36,21 @@ La signification des sections est encore valide. Mais les sous-niveaux ont pu ch
 
 Le caractère multi-classe est évident. Un document peut être associé à plusieurs classes. Par rapport, à l'algorithme d'aprentissage, le document est considéré comme un exemple valide pour chacune des classes.
 
+### les documents
 
+
+     #####WO015635920010809#####
+     <record cy="WO" an="AU0100080" pn="WO015635920010809" dnum="0156359" kind="A1">
+     <prs><pr prn="AU20000203 PQ 5409"/></prs>
+     <ipcs ed="7" mc="A01B00100"><ipc ic="A01C00502"></ipc><ipc ic="E02D00104"></ipc><ipc ic="E21B02500"></ipc><ipc ic="E21B04902"></ipc></ipcs>
+     <pas><pa>MORRISON, Michael, Joseph</pa></pas>
+     <tis><ti xml:lang="EN">SOIL MANIPULATING TOOL</ti></tis>
+     <abs><ab xml:lang="EN">A soil manipulating tool is disclosed which has a handle (12) and a soil penetrating portion (14). The soil penetrating portion (14) is formed from a helical or spiral rod or wire (13) which defines a cavity (18). The rod or wire (13) may be hollow so that fertilizer or other liquid material can pass through the hollow rod wire (13) into the soil in which the tool is to be used. The tool may also include an abutment member for limiting the amount of penetration of the tool into the soil to facilitate churning up of the soil and a blade may also be provided across one of the spirals of the portion (14) to provide a chopping of soil so that a hole can be formed by removal of a plug of soil but at the same time leaving loosened soil at the bottom of the hole. The tool has particular application in aerating and manipulating composted material and the removal of composted material from a compost bin as well as garden applications for the formation of holes, and the aeration of soil facilitating plant growth.</ab>
+     </abs>
+     </record>
+
+
+Dans le dossier `MYCLASS_MODEL\sample\alpha` contient les catalogues et le corpus pour la suite de travail.
 
 
 
