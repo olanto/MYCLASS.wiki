@@ -85,6 +85,21 @@ La structure de dossier doit exister avant l'indexation.
  
 Par convention, les structures sont dans le dossier `data`. Le projet `myfirst` contient un dossier `sto0 `et un dossier `mnn`.
 
+### Indexons notre corpus
+
+Nous avons vu plus haut que le programme `CreateIndexForCat` va effectuer l'indexation.
+
+Dans le log, on trouve les statistiques suivantes:
+
+     STATISTICS global:
+     wordmax: 262144, wordnow: 178462, used: 68%
+     documax: 262144, docunow: 75251, used: 28%
+     docIdx: 75251 docValid: 75251, valid: 100%
+     totidx: 0
+
+Dans notre cas, 178462 mots différents pour 75251 documents.
+
+## Premier entrainement et test
 
 
 
