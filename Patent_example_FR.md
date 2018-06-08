@@ -163,8 +163,26 @@ Rappelons que la ligne de résultat s'interprète comme suit:
 - `1249,`: précision de la deuxième prédiction toutes les classes si la première décision était fausse (12.49%.)
 - `334`: précision de la troisième prédiction toutes les classes si la deuxième décision était fausse (3.34%)
 
+En modifiant le niveau de classification, nous obtenons les résultats suivant pour les autres niveaux
 
+### Classe (114)
 
+Manyclass1000.0,1.06,2,300.0,300.0,8892,1107,7114,1315,461
+detail in: C:/MYCLASS_MODEL/experiment/first/detailalphaMan-ManyDetail-Class.txt
+
+### Sous-Classe (451)
+
+Manyclass1000.0,1.06,2,300.0,300.0,8107,1892,6175,1386,546
+detail in: C:/MYCLASS_MODEL/experiment/first/detailalphaMan-ManyDetail-Class.txt
+
+### Main-Groupe (1847)
+
+Manyclass1000.0,1.06,2,300.0,300.0,6807,3192,4859,1312,636
+detail in: C:/MYCLASS_MODEL/experiment/first/detailalphaMan-ManyDetail-Class.txt
+
+En regroupant tout nos résultat dans un tableur, nous obtenons le graphe suivant:
+
+![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/patentClassification.png)
 
 
 
