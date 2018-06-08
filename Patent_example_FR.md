@@ -101,8 +101,35 @@ Dans notre cas, 178462 mots différents pour 75251 documents.
 
 ## Premier entrainement et test
 
+Le programme à utiliser pour faire le training et le test est `ExperimentManual`.
+L'ensemble des paramètres est décrit dans [Paramètres d'entrainement et de test](Training_annexe)
 
+Nous définissons ici les catalogues. Le catalogue de test est vide car nous utilisons un test 80/20 à partir du catalogue d'entrainement. Nous chargeons les catalogues avec une classification sur sept caractères (**NNOneN.CAT_MAINGROUP7**).
 
+ 
+        // define path to catalog
+        String fntrain = SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/alpha/MAINGROUP_TRAIN.cat";
+        String fntest = SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/alpha/EMPTY.cat";
+        // load catalog at the specified level (NNOneN.CAT_MAINGROUP7 = 7 chars codification in this case)
+        NNBottomGroup BootGroup = new NNBottomGroup(id, fntrain, fntest, NNOneN.CAT_MAINGROUP7, false, false);
+
+Notre test est effectué sur les trois premières prédictions. Nous effectuons les tests en Mono  et Multi classement 
+ 
+        // TEST -- parameters for the test
+                3, // int Nfirst,
+                true, // boolean maintest,
+                true, // boolean maintestGroupdetail,
+                true, // boolean maintestDocumentdetail,
+                true, // boolean multitest,
+                true, // boolean multitestGroupdetail ,
+                false // boolean multitestOtherdetail 
+
+Comme la classification est hiérarchique, nous pouvons faire un test à chaque niveau
+
+- **NNOneN.CAT_SECTION** - Section (caractère de 1 à 1) : **A**
+- **NNOneN.CAT_CLASS** - Classe  (caractère de 1 à 3) : **A01**
+- **NNOneN.CAT_SUB** - Sous-Classe  (caractère de 1 à 4) : **A01B**
+- **NNOneN.CAT_MAINGROUP7** - Groupe principal  (caractère de 1 à 7) : **A01B001**
 
 
 
