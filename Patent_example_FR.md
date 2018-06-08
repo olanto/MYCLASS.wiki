@@ -30,7 +30,7 @@ Hiérarchique signifie que la classe attribuée est décomposable en plusieurs n
 - Section (caractère de 1 à 1) : **A**
 - Classe  (caractère de 1 à 3) : **A01**
 - Sous-Classe  (caractère de 1 à 4) : **A01B**
-- Groupe principal  (caractère de 1 à 6) : **A01B001**
+- Groupe principal  (caractère de 1 à 7) : **A01B001**
 
 La signification des sections est encore valide. Mais les sous-niveaux ont pu changer dans les versions suivantes de l'iPC. Donc e corpus ne peut pas être utiliser pour la classification des brevets!
 
