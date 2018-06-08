@@ -184,7 +184,11 @@ En regroupant tout nos résultat dans un tableur, nous obtenons le graphe suivan
 
 ![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/patentClassification.png)
 
+## Liste d'expérience dans un fichier
+
+Il peut être fastidieux de lancer chaque expérience manuellement. Un autre mode `ExperimentFromFile` permet de mettre les paramètre dans un fichier. 
+Les paramètres sont dans le même ordre que l'appel manuel.
 
 
-
+dans `/experiment/first/`, on trouve le fichier `fullalpha.txt` qui contient les expériences pour chaque niveau.
 
