@@ -124,12 +124,46 @@ Notre test est effectué sur les trois premières prédictions. Nous effectuons 
                 true, // boolean multitestGroupdetail ,
                 false // boolean multitestOtherdetail 
 
-Comme la classification est hiérarchique, nous pouvons faire un test à chaque niveau
+Comme la classification est hiérarchique, nous pouvons faire un test à chaque niveau en modifiant le paramètre du niveau de classification.
 
 - **NNOneN.CAT_SECTION** - Section (caractère de 1 à 1) : **A**
 - **NNOneN.CAT_CLASS** - Classe  (caractère de 1 à 3) : **A01**
 - **NNOneN.CAT_SUB** - Sous-Classe  (caractère de 1 à 4) : **A01B**
 - **NNOneN.CAT_MAINGROUP7** - Groupe principal  (caractère de 1 à 7) : **A01B001**
+
+
+Voici quelques résultats
+
+### Section (8)
+
+Les résultats Mainclass ont la signification suivante: on considère que le premier symbole dans la liste du catalogue correspond à une classe principale et donc le test est fait en ignorant les autres symboles de la liste.
+
+Mainclass1000.0,1.06,2,300.0,300.0,9545,454,7443,1664,437
+detail in: C:/MYCLASS_MODEL/experiment/first/detailalphaMan-MainDetail-Class.txt
+
+Rappelons que la ligne de résultat s'interprète comme suit:
+
+- `Mainclass1000.0,1.06,2,300.0,300.0,`: paramètre d'entrainement
+- `9545,`: la somme de la précision des trois premières prédiction (95.45%)
+- `454,`: la somme des erreurs des trois premières prédiction (4.54%)
+- `7443,`: précision de la premières prédiction (74.43%)
+- `1664,`: précision de la deuxième prédiction (1664%.)
+- `437`: précision de la troisième prédiction (4.37%)
+
+Les résultats Manyclass ont la signification suivante: On teste si la première prédiction est dans la liste des résultats attendu. Si c'est le cas, on considère que prédiction est juste et on ne teste pas les suivantes. Sinon on considère la prédiction comme erronée et l'on teste la prochaine prédiction (Ceci évite que plusieurs prédictions peuvent être comptée comme juste pour un même test).
+
+Manyclass1000.0,1.06,2,300.0,300.0,9701,298,8116,1249,334
+detail in: C:/MYCLASS_MODEL/experiment/first/detailalphaMan-ManyDetail-Class.txt
+
+
+Rappelons que la ligne de résultat s'interprète comme suit:
+
+- `9701,`: la somme de la précision des trois premières prédiction (97.01%)
+- `8116,`: précision de la premières prédiction parmi toutes les classes  (81.16%)
+- `1249,`: précision de la deuxième prédiction toutes les classes si la première décision était fausse (12.49%.)
+- `334`: précision de la troisième prédiction toutes les classes si la deuxième décision était fausse (3.34%)
+
+
 
 
 
