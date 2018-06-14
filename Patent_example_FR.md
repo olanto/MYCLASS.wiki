@@ -215,5 +215,15 @@ Nous avons récupéré le résultat dans un tableur et nous avons établi le gra
 
 Nous pouvons constater que le nombre d'exemples améliore la précision. Par contre l'impact devient de plus en plus faible.
 
+## résumé
+
+Nous avons vu:
+
+- comment utiliser une classification hiérarchique
+- comment faire le training et le test à chaque niveau de la hiérarchie
+- comment organiser une ensemble de tests dans un fichier
+- comment exploiter les résultats des tests
+
+Nous allons poursuivre avec le même exemple et examiner comment créer un réseaux de neurone pour chaque noeud de la hierarchie. Et comment exploiter l'ensemble de ces NN [Classification des brevets](MNN_example_FR).
 
 
