@@ -187,10 +187,33 @@ En regroupant tout nos résultat dans un tableur, nous obtenons le graphe suivan
 ## Liste d'expérience dans un fichier
 
 Il peut être fastidieux de lancer chaque expérience manuellement. Un autre mode `ExperimentFromFile` permet de mettre les paramètre dans un fichier. 
-Les paramètres sont dans le même ordre que l'appel manuel.
+Les paramètres sont dans le même ordre que l'appel manuel. L'ensemble des paramètres est décrit dans [Paramètres d'entrainement et de test](Training_annexe)
 
-dans `/experiment/first/`, on trouve le fichier `fullalpha.txt` qui contient les expériences pour chaque niveau.
+Dans `/experiment/first/`, on trouve le fichier `fullalpha.txt` qui contient les expériences pour chaque niveau.
 
-Le résultat se trouve dans fullalpha.txt.res, on trouve un fichier de valeurs séparé par des tabulateurs. ( voir [Fichier de résultat](result_file_annexe))
+Le programme à utiliser pour faire le training et le test est `ExperimentFromFile`. Comme dans la version manuelle, nous définissons aussi les catalogues. Et Nous chargeons les catalogues avec une classification sur sept caractères (**NNOneN.CAT_MAINGROUP7**).
+
+Les deux lignes suivantes construisent la listes des expériences et les exécutent.
+
+        List<Experiment> list = Experiment.loadSetOfExperiment(SenseOS.getMYCLASS_ROOT()+ "MYCLASS_MODEL/experiment/first/fullalpha.txt");
+        Experiment.runSetOfExperiment(list);
+
+Les résultats se trouve dans fullalpha.txt.res, on trouve un fichier de valeurs séparées par des tabulateurs. ( voir [Fichier de résultat](result_file_annexe))
+
+Les résultats sont similaires à ceux des expériences manuelles.
+
+## Une autre expérience
+
+Utilisons la liste des expériences pour examiner l'impact du nombre d'exemples du training sur la précision
+
+Dans le fichier `sizetrainingimpact.txt`, nous créons une expérience tous les 5% de la totalité du training. Nous fixons que toutes les expériences se font au niveau classe. Nous modifions le programme (le nom de fichier). Et nous exécutons le programme.
+
+
+Nous avons récupérer le résultat dans un tableur et nous avons établi le graphique suivant:
+
+![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/sizeImpact.png)
+
+Nous pouvons constater que le nombre d'exemples améliore la précision. Par contre l'impact devient de plus en plus faible.
+
 
 
