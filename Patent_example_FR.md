@@ -209,7 +209,7 @@ Utilisons la liste des expériences pour examiner l'impact du nombre d'exemples 
 Dans le fichier `sizetrainingimpact.txt`, nous créons une expérience tous les 5% de la totalité du training. Nous fixons que toutes les expériences se font au niveau classe. Nous modifions le programme (le nom de fichier). Et nous exécutons le programme.
 
 
-Nous avons récupérer le résultat dans un tableur et nous avons établi le graphique suivant:
+Nous avons récupéré le résultat dans un tableur et nous avons établi le graphique suivant:
 
 ![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/sizeImpact.png)
 
