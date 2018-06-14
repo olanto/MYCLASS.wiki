@@ -1,3 +1,5 @@
+# Examine the result file from training and test experiment
+
 
      fileName	alpha1	alpha3	alpha4	alpha7
      path	C:/MYCLASS_MODEL/experiment/first/	C:/MYCLASS_MODEL/experiment/first/	C:/MYCLASS_MODEL/experiment/first/	C:/MYCLASS_MODEL/experiment/first/
