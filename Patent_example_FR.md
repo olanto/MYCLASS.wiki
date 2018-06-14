@@ -189,6 +189,8 @@ En regroupant tout nos résultat dans un tableur, nous obtenons le graphe suivan
 Il peut être fastidieux de lancer chaque expérience manuellement. Un autre mode `ExperimentFromFile` permet de mettre les paramètre dans un fichier. 
 Les paramètres sont dans le même ordre que l'appel manuel.
 
-
 dans `/experiment/first/`, on trouve le fichier `fullalpha.txt` qui contient les expériences pour chaque niveau.
+
+Le résultat se trouve dans fullalpha.txt.res, on trouve un fichier de valeurs séparé par des tabulateurs. ( voir [Fichier de résultat](result_file_annexe))
+
 
