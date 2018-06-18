@@ -224,6 +224,6 @@ Nous avons vu:
 - comment organiser une ensemble de tests dans un fichier
 - comment exploiter les résultats des tests
 
-Nous allons poursuivre avec le même exemple et examiner comment créer un réseaux de neurone pour chaque noeud de la hierarchie. Et comment exploiter l'ensemble de ces NN [Classification des brevets](MNN_example_FR).
+Nous allons poursuivre avec le même exemple et examiner comment créer un réseaux de neurone pour chaque noeud de la hierarchie. Et comment utiliser l'ensemble de ces NN dans une application [Hierarchie de réseaux de neurones](MNN_example_FR).
 
 
