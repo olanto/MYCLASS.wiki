@@ -17,11 +17,33 @@ Pour notre exemple sur la collection alpha du Wipo, on doit construire:
 
 On doit donc construire 707 classifieurs pour couvrir tous les cas.
 
-## Premier entrainement et test
+## Calculer le HNN
 
 Le programme à utiliser pour faire le training et le test est `BuildMNN`.
 
 L'ensemble des paramètres est décrit dans [Paramètres pour construire la hiérarchie des classifieurs](BuildMNN_annexe)
+
+Par convention, les structures sont dans le dossier `data`. Le projet `myfirst` contient un dossier `mnn` qui contiendra le résultat des calculs.
+
+Exécutons le programme.
+
+Le log enregistre la construction de tous les NN. La fin du log doit ressembler à ceci
+
+     recording NN: 7.C09G @706
+     START [2018/06/20 13:31:52] : compress MNN file
+     ............
+     STOP [2018/06/20 13:32:48]: compress MNN file - 55481 ms
+     end of NNmany save
+     #NN:707#NN-cat:8977
+     STOP [2018/06/20 13:32:49]: global time -------------------------------- - 134115 ms
+     BUILD SUCCESSFUL (total time: 2 minutes 25 seconds)
+
+On y voit l'enregistrement du dernier NN (`7.C09G @706`), la compression des NN. 
+Un résumé des ressources utilisée `#NN:707#NN-cat:8977` soit 707 NN et un total de 8977 classes.
+
+
+
+
 
 
 
