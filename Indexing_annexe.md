@@ -2,7 +2,7 @@
 
 
 
-## permatent constant for this index
+## permanent constants for this index
 
 ### words and docs implementation
 
