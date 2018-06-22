@@ -39,7 +39,19 @@ Le log enregistre la construction de tous les NN. La fin du log doit ressembler 
      BUILD SUCCESSFUL (total time: 2 minutes 25 seconds)
 
 On y voit l'enregistrement du dernier NN (`7.C09G @706`), la compression des NN. 
-Un résumé des ressources utilisée `#NN:707#NN-cat:8977` soit 707 NN et un total de 8977 classes.
+Un résumé des ressources utilisées `#NN:707#NN-cat:8977` soit 707 NN et un total de 8977 classes.
+
+## les fichiers du HNN
+
+le dossier  `mnn` contient les fichiers suivants
+
+- `alpha.mnn` (37M) : le fichier donnant toutes informations sur tous les NN de la hiérarachie.
+- `alpha.cmnn` (43M) : le fichier compressé de tous les NN.
+- `alpha.rmnn` 511M) : le fichier intermédiaire de travail pour contruire tous les NN.
+
+Le fichier .rmnn est assez volumineux. Sa taille est le produit du nombre de features par le total des classes du HNN.
+
+
 
 
 
