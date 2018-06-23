@@ -56,19 +56,20 @@ Le fichier .rmnn est assez volumineux. Sa taille est le produit du nombre de fea
 Nous allons voir une application qui utilise le HNN.
 
 Pour cela nous utilisons une classe (`classify`) qui permet d'utiliser la hiérarchie de NN.
+L'initialisation demande d'accéder à l'index pour identifier les termes avec les mêmes numéros et d'ouvrir le HNN. Le fichier produit .mnn est utilisé. On doit impérativement indiquer le même nombre de classe maximum. Les trois derniers paramètres permettent de régler le cache.
 
      public static void init() {  // init class
      if (id == null) {
-     System.out.println("-------- init indexer and HNN");
-     id = new IdxStructure("QUERY", new ConfigurationForCat());
-     id.Statistic.global();         
-     MM = new Categorizer(nnfile,
-     false, // chargement du r�seau complet
-     10000, // maxclass
-     2000, // cache size
-     16, // start level
-     4 // free cache
-     );
+          System.out.println("-------- init indexer and HNN");
+          id = new IdxStructure("QUERY", new ConfigurationForCat());
+          id.Statistic.global();         
+          MM = new Categorizer(nnfile,
+               false, // load all in memory
+               10000, // maxclass
+               2000, // cache size
+               16, // start level
+               4 // free cache
+          );
      }
 
 
