@@ -143,6 +143,18 @@ from class to maingroup	  choice:1	  **B60G017**	  730	  choice:2	  B60G011	  66
 
 from subclass to maingroup	  choice:1	  **B60G017**	  945	  choice:2	  B60G003	  804	  choice:3	  B60G007	  774
 
+On voit qu'il est facile de transformer cette application pour lui donner une interface utilisateur.
+
+## résumé
+
+Nous avons vu:
+
+- La notion de Hiérarchie de Réseaux de Neuronnes (HNN)
+- Comment construire et stocker le HNN
+- Comment écrire un programme qui exploite le HNN
+
+Dans l'exemple suivant, nous allons revenir sur la détection des langues et développer un WebService REST [Développer un WS REST](Dev_WebService_FR).
+
 
 
 
