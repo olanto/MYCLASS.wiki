@@ -72,11 +72,13 @@ L'initialisation demande d'accéder à l'index pour identifier les termes avec l
           );
      }
 
-La méthode que nous allons utiliser est advise(text, startWith, levelOfClassification). Le processus de classification se décompose en:
+Le processus de classification se décompose en:
 
 - Initialier le HNN.
 - Parser le document à classifier (construire le BOW du document)
 - Classifier le document.
+
+La méthode que nous allons utiliser est `advise(text, startWith, levelOfClassification)`.
 
      public static String advise(String p, String starWith, String level) {
           init();
@@ -84,6 +86,7 @@ La méthode que nous allons utiliser est advise(text, startWith, levelOfClassifi
           return guessSimple(rq, starWith, level);
      }
 
+Le programme de test est le suivant:
 
 
 
