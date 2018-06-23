@@ -89,6 +89,35 @@ La méthode que nous allons utiliser est `advise(text, startWith, levelOfClassif
 Le programme de test est le suivant:
 
 
+    public class ApplicationText2Class {   
+        public static void main(String[] args) {
+        msg("init clssifier ...");
+        Classify.init();       
+        String patentAbstract="The invention is a suspension for motor vehicles and the like which adjustably controls the wheel height of the vehicle relative to the chassis during turns. Sensors convert vehicle turn angle and velocity information into electrical signals for initiating pressure changes in selected expansible springs for adjustably offsetting the centrifugal force occurring during turns.\n";
+        
+       // from root
+      System.out.println("from root to section"+Classify.advise(patentAbstract, "", "1")); // to section
+      System.out.println("from root to class"+Classify.advise(patentAbstract, "", "3")); // to class
+      System.out.println("from root to subclass"+Classify.advise(patentAbstract, "", "4")); // to subclass
+      System.out.println("from root to maingroup"+Classify.advise(patentAbstract, "", "7")); // to maingroup
+
+      // from section
+      System.out.println("from section to class"+Classify.advise(patentAbstract, "B", "3")); // to class
+      System.out.println("from section to subclass"+Classify.advise(patentAbstract, "B", "4")); // to subclass
+      System.out.println("from section to maingroup"+Classify.advise(patentAbstract, "B", "7")); // to maingroup
+     
+      // from class
+      System.out.println("from class to subclass"+Classify.advise(patentAbstract, "B60", "4")); // to subclass
+      System.out.println("from class to maingroup"+Classify.advise(patentAbstract, "B60", "7")); // to maingroup
+     
+      // from subclass
+      System.out.println("from subclass to maingroup"+Classify.advise(patentAbstract, "B60G", "7")); // to maingroup
+      msg("end ...");
+    }    
+    }
+
+
+
 
 
 
