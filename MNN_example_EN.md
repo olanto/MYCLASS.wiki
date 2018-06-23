@@ -21,7 +21,7 @@ We must build 707 classifiers to cover all cases.
 
 The program to use for training and testing is `BuildMNN`.
 
-The set of parameters is described in [Parameters to build the hierarchy of classifiers] (BuildMNN_annex)
+The set of parameters is described in [Parameters to build the hierarchy of classifiers](BuildMNN_annexe)
 
 By convention, structures are in the `data` folder. The `myfirst` project contains a` mnn` folder which will contain the result of the calculations.
 
@@ -153,7 +153,9 @@ We saw:
 - How to build and store the HNN
 - How to write a program that exploits the HNN
 
-In the following example, we will go back to language detection and develop a REST WS WebService [Dev_WebService_EN].
+In the following example, we will go back to language detection and develop a REST WS [WS REST](Dev_WebService_EN).
+
+.
 
 
 
