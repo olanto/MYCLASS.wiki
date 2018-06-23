@@ -116,9 +116,12 @@ Le programme de test est le suivant:
     }    
     }
 
-La classification attendue pour le document est `B60G17/0162`. On voit que l'on a tester toutes les possibilités de classification.
+La classification attendue pour le document est `B60G17/0162`. On voit que l'on a testé toutes les possibilités de classification.
 
-En exécutant le programme on obtient les résultats suivant
+En exécutant le programme on obtient les résultats suivant:
+
+
+Chaque test montre trois prédictions. Pour chaque prédiction, nous avons le symbole de la classe ainsi que le score associé à la classe. Au dessus de 1000 est considéré statisiquement comme un bon score. Le score peut être associé à la confiance dans la prédiction.
 
 from root to section	  choice:1	  **B**	  1298	  choice:2	  G	  651	  choice:3	  A	  579
 
