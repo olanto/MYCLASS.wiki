@@ -120,16 +120,16 @@ La classification attendue pour le document est `B60G17/0162`. On voit que l'on 
 
 En exécutant le programme on obtient les résultats suivant
 
-    from root to section	  choice:1	  **B**	  1298	  choice:2	  G	  651	  choice:3	  A	  579
-    from root to class	  choice:1	  B60	  1429	  choice:2	  G01	  802	  choice:3	  B62	  701
-    from root to subclass	  choice:1	  B60G	  873	  choice:2	  B60R	  785	  choice:3	  B62D	  779
-    from root to maingroup	  choice:1	  B60G011	  723	  choice:2	  B60G017	  712	  choice:3	  G05D001	  688
-    from section to class	  choice:1	  B60	  1531	  choice:2	  B62	  779	  choice:3	  B04	  727
-    from section to subclass	  choice:1	  B60R	  813	  choice:2	  B60G	  803	  choice:3	  B62D	  790
-    from section to maingroup	  choice:1	  B60G003	  713	  choice:2	  B60G011	  707	  choice:3	  B60G017	  704
-    from class to subclass	  choice:1	  B60G	  1233	  choice:2	  B60R	  643	  choice:3	  B60S	  580
-    from class to maingroup	  choice:1	  B60G017	  730	  choice:2	  B60G011	  666	  choice:3	  B60G003	  627
-    from subclass to maingroup	  choice:1	  B60G017	  945	  choice:2	  B60G003	  804	  choice:3	  B60G007	  774
+from root to section	  choice:1	  **B**	  1298	  choice:2	  G	  651	  choice:3	  A	  579
+from root to class	  choice:1	  **B60**	  1429	  choice:2	  G01	  802	  choice:3	  B62	  701
+from root to subclass	  choice:1	  **B60G**	  873	  choice:2	  B60R	  785	  choice:3	  B62D	  779
+from root to maingroup	  choice:1	  B60G011	  723	  choice:2	  **B60G017**	  712	  choice:3	  G05D001	  688
+from section to class	  choice:1	  **B60**	  1531	  choice:2	  B62	  779	  choice:3	  B04	  727
+from section to subclass	  choice:1	  B60R	  813	  choice:2	  **B60G**	  803	  choice:3	  B62D	  790
+from section to maingroup	  choice:1	  B60G003	  713	  choice:2	  B60G011	  707	  choice:3	  **B60G017**	  704
+from class to subclass	  choice:1	  **B60G**	  1233	  choice:2	  B60R	  643	  choice:3	  B60S	  580
+    from class to maingroup	  choice:1	  **B60G017**	  730	  choice:2	  B60G011	  666	  choice:3	  B60G003	  627
+    from subclass to maingroup	  choice:1	  **B60G017**	  945	  choice:2	  B60G003	  804	  choice:3	  B60G007	  774
 
 
 
