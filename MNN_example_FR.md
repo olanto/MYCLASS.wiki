@@ -49,7 +49,29 @@ le dossier  `mnn` contient les fichiers suivants
 - `alpha.cmnn` (43M) : le fichier compressé de tous les NN.
 - `alpha.rmnn` 511M) : le fichier intermédiaire de travail pour contruire tous les NN.
 
-Le fichier .rmnn est assez volumineux. Sa taille est le produit du nombre de features par le total des classes du HNN.
+Le fichier .rmnn est assez volumineux. Sa taille est le produit du nombre de features par le total des classes du HNN. Mais après la compression, il peut être supprimé.
+
+## application utilisant le HNN
+
+Nous allons voir une application qui utilise le HNN.
+
+Pour cela nous utilisons une classe (`classify`) qui permet d'utiliser la hiérarchie de NN.
+
+   public static void init() {  // init class
+        if (id == null) {
+            System.out.println("-------- init indexer and HNN");
+            id = new IdxStructure("QUERY", new ConfigurationForCat());
+            id.Statistic.global();         
+            MM = new Categorizer(nnfile,
+                    false, // chargement du r�seau complet
+                    10000, // maxclass
+                    2000, // cache size
+                    16, // start level
+                    4 // free cache
+                    );
+        }
+
+
 
 
 
