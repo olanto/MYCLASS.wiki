@@ -81,7 +81,12 @@ Rappelons que la ligne de résultat s'interprète comme suit:
 - `0,`: précision de la deuxième prédiction (0%.)
 - `0`: précision de la troisième prédiction (0%)
 
-Le résultat indique un sans faute.
+Le résultat indique un sans faute. Donc la matrice de confusion n'est pas utile.
+
+
+### build top features
+
+Cette fonctionnalité, nous donne les mots les plus valorisés lors de l'entrainement. Parmi eux, on retrouve les mots outils (stop words). D'autres mots sont aussi dans la liste, car la liste ne tient pas compte de la fréquence du mot dans le corpus. On peut constater que les termes qui apparaissent sont moins dominés par la composition du corpus mais reflète plus la langue.
 
      ---- 0 HU, nbdoc:1000,_és_a,_az_e,_szer,_rend,_nem_,ében_,követ,_köve,a_és_,határ,gálla,kell_,_közö,_a_kö,_hatá,atkoz,állam,amely,k_és_,almaz,ában_,_cikk,eket_,atáro,tároz,lepít,_hamu,ülepí,epítő,tagál,agáll,etkez,_amel,_az_a,rszág,mint_,k_az_,ber_i,ának_,_romá,román,tkező,_a_cs,kozás,orszá,tott_,gatás,ének_,és_a_,_vona
      ---- 1 ET, nbdoc:1000,atud_,gaari,akse_,aaria,tatud,takse,ulgaa,lgaar,_järg,riigi,eenia,_ning,liikm,iikme,_koha,_pašr,e_ja_,_või_,aasta,rumee,umeen,meeni,sioon,kogu_,e_koh,ataks,tsioo,damis,_aast,_rume,tikli,mille,järgm,ärgmi,nõuko,õukog,ukogu,_kui_,se_ko,kmesr,mesri,esrii,rgmis,iooni,usel_,halda,otsus,_nõuk,hoidl,oidla
@@ -106,13 +111,48 @@ Le résultat indique un sans faute.
      ---- 20 DA, nbdoc:1000,_til_,n_og_,_fra_,iske_,delse,g_af_,en_og,e_af_,erne_,skal_,_rumæ,rumæn,umæni,mænie,ænien,_af_d,inger,r_og_,_anve,anven,nvend,_ikke,_af_s,_og_d,_ved_,_og_a,_stk_,r_der,r_er_,er_og,holde,følge,_af_e,_følg,n_af_,ølgen,l_af_,_og_r,elses,lder_,lige_,r_af_,af_de,ng_af,hold_,else_,for_d,emmel,sætte,andle
      ---- 21 RO, nbdoc:537,ilor_,edži_,e_în_,care_,_care,_în_c,_aces,acest,iile_,area_,ului_,_și_a,entul,ă_și_,i_și_,_sau_,ționa,ntul_,elor_,ntru_,pentr,ează_,ități,erea_,_pent,_părț,părți,itate,rezen,privi,entru,tului,i_în_,rilor,țiile,te_în,i_de_,ezent,siliu,_sunt,sunt_,izați,_și_c,ă_în_,onsil,nsili,nizaț,_acor,acord,oate_
 
-
+## mise en production
 
 La mise en production est complétée par:
 
 - construction et stockage des réseaux de neurones des classifieurs de la hiérarchie de classification.
 - publication du classifieur avec un WebService
 - élaboration des applications clientes.
+
+## Calculer le HNN
+
+Le programme à utiliser pour faire le training et le test est `BuildMNN`.
+
+L'ensemble des paramètres est décrit dans [Paramètres pour construire la hiérarchie des classifieurs](BuildMNN_annexe). Dans notre cas, le nombre total de réseaux est 1 et le nombre de catégories est 22
+
+Par convention, les structures sont dans le dossier `data`. Le projet `myfirst` contient un dossier `mnn` qui contiendra le résultat des calculs.
+
+Exécutons le programme.
+
+Le log enregistre la construction de tous les NN. La fin du log doit ressembler à ceci
+
+     recording NN: 2. @0
+     START [2018/06/26 14:28:03] : compress MNN file
+     ...................................
+     STOP [2018/06/26 14:28:06]: compress MNN file - 3037 ms
+     end of NNmany save
+     #NN:1#NN-cat:22
+     STOP [2018/06/26 14:28:07]: global time -------------------------------- - 5798 ms
+     BUILD SUCCESSFUL (total time: 28 seconds)
+     On y voit l'enregistrement du dernier NN (`7.C09G @706`), la compression des NN. 
+     Un résumé des ressources utilisées `#NN:707#NN-cat:8977` soit 707 NN et un total de 8977 classes.
+
+## les fichiers du HNN
+
+le dossier  `mnn` contient les fichiers suivants
+
+- `langdetectngram.mnn` (6M) : le fichier donnant toutes informations sur tous les NN de la hiérarachie.
+- `langdetectngram.cmnn` (2M) : le fichier compressé de tous les NN.
+- `langdetectngram.rmnn` (3M) : le fichier intermédiaire de travail pour contruire tous les NN.
+
+Le fichier .rmnn est assez volumineux. Sa taille est le produit du nombre de features par le total des classes du HNN. Mais après la compression, il peut être supprimé.
+
+
 
 
 
