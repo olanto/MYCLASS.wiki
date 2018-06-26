@@ -64,6 +64,49 @@ Dans notre cas, 993631 mots différents pour 21539 documents. (Rappelons que la 
 
 ## Premier entrainement et test
 
+Le programme à utiliser pour faire le training et le test est `ExperimentManual`. L'ensemble des paramètres est décrit dans [Paramètres d'entrainement et de test](Training_annexe). Nous reprenons le même catalogue et les mêmes paramètres que dans l'expérience avec les mots
+
+
+Voici quelques résultats
+
+   Mainclass1000.0,1.06,2,300.0,300.0,10000,0,10000,0,0
+   detail in: C:/MYCLASS_MODEL/experiment/langdetectngram/detailngram5-MainDetail-Class.txt
+
+Rappelons que la ligne de résultat s'interprète comme suit:
+
+- `Mainclass1000.0,1.06,2,300.0,300.0,`: paramètre d'entrainement
+- `10000,`: la somme de la précision des trois premières prédiction (100%)
+- `0,`: la somme des erreurs des trois premières prédiction (0%)
+- `10000,`: précision de la premières prédiction (100%)
+- `0,`: précision de la deuxième prédiction (0%.)
+- `0`: précision de la troisième prédiction (0%)
+
+Le résultat indique un sans faute.
+
+     ---- 0 HU, nbdoc:1000,_és_a,_az_e,_szer,_rend,_nem_,ében_,követ,_köve,a_és_,határ,gálla,kell_,_közö,_a_kö,_hatá,atkoz,állam,amely,k_és_,almaz,ában_,_cikk,eket_,atáro,tároz,lepít,_hamu,ülepí,epítő,tagál,agáll,etkez,_amel,_az_a,rszág,mint_,k_az_,ber_i,ának_,_romá,román,tkező,_a_cs,kozás,orszá,tott_,gatás,ének_,és_a_,_vona
+     ---- 1 ET, nbdoc:1000,atud_,gaari,akse_,aaria,tatud,takse,ulgaa,lgaar,_järg,riigi,eenia,_ning,liikm,iikme,_koha,_pašr,e_ja_,_või_,aasta,rumee,umeen,meeni,sioon,kogu_,e_koh,ataks,tsioo,damis,_aast,_rume,tikli,mille,järgm,ärgmi,nõuko,õukog,ukogu,_kui_,se_ko,kmesr,mesri,esrii,rgmis,iooni,usel_,halda,otsus,_nõuk,hoidl,oidla
+     ---- 2 PL, nbdoc:1000,_prze,_przy,_oraz,oraz_,_któr,nego_,_bułg,bułga,ułgar,dnia_,_dla_,_dnia,łgari,_się_,astęp,_lub_,mieni,nych_,ości_,jące_,ienia,stępu,rzyst,owego,_wspó,_środ,_ustę,ustęp,munii,_czło,człon,złonk,_pańs,państ,aństw,spraw,tępuj,tanow,anowi,wspól,spóln,_okre,kich_,ego_w,odnie,awie_,unii_,nia_r,ępują,ych_w
+     ---- 3 LT, nbdoc:1000,ijos_,_dėl_,io_d_,alsty,lstyb,pagal,joje_,taiko,_susi,ijoje,taryb,ybos_,_kiek,inių_,ų_ir_,jimo_,aikom,tojim,ojimo,_taik,_tary,_kaip,stybė,_prie,_bend,bendr,kaip_,_gali,_iki_,stoji,_arba,_ir_r,strai,traip,_dali,rijos,aipsn,ir_ru,_narė,inės_,_yra_,_pasi,raips,tinka,_nuo_,agal_,arija,s_tai,_įsto,įstoj
+     ---- 4 EL, nbdoc:1000,_και_,_της_,_από_,_την_,_των_,_στο_,από_τ,_για_,_περι,_του_,_που_,νται_,για_τ,πό_το,ς_της,_προσ,_βουλ,βουλγ,ουλγα,υλγαρ,πό_τη,ό_την,τους_,_στη_,στο_σ,_με_τ,λγαρί,γαρία,εται_,σεις_,ς_περ,και_τ,ια_τη,_κράτ,τικά_,την_ε,_σημε,νή_στ,_δεξα,δεξαμ,εξαμε,ξαμεν,αμενή,μενή_,ενή_σ,ή_στά,_στάχ,στάχτ,τάχτη,άχτης
+     ---- 5 LV, nbdoc:1000,_gada,ijas_,gārij,ības_,bulgā,ulgār,gada_,_kas_,_vai_,lgāri,šanas,ttiec,anas_,attie,ārija,s_un_,u_un_,jiem_,_pado,padom,unktā,notei,oteik,līgum,iecīb,nktā_,_note,_pant,ā_ar_,_rumā,_līdz,umus_,tiecī,ievie,ācija,ciju_,_piev,pievi,_piem,rumān,umāni,mānij,vieno,piemē,iemēr,bilst,starp,dalīb,alībv,lībva
+     ---- 6 MT, nbdoc:1000,_tal-,zzjon,_għan,għand,zjoni,_jew_,_apos,apos_,azzjo,jiet_,a_apo,_li_j,_il-k,_għal,_ta_a,ta_ap,l-ist,mill-,kara_,_anka,ankar,nkara,komun,i_għa,ijiet,_minn,ħandh,joni_,_it-t,_jkun,_il-p,l-pro,n_il-,a_għa,a_li_,ni_ta,ista,i_li_,li_ji,kunu_,l-kom,_tkun,pos_l,andu_,plika,_l-is,l-art,rtiko,tikol,ħandu
+     ---- 7 DE, nbdoc:1000,_und_,_von_,chen_,ungen,_über,_die_,_folg,_für_,ung_d,_nach,_vom_,_eine,enden,_dies,g_des,n_und,_werd,werde,nach_,folge,_auf_,n_ein,scheb,chebe,hmen_,diese,der_r,ische,_mitg,mitgl,itgli,tglie,glied,r_ver,_aus_,_oder,oder_,satz_,erden,und_d,lich_,ecken,über_,_des_,lieds,ng_de,ahmen,_absa,absat,bsatz
+     ---- 8 SL, nbdoc:1000,bolga,olgar,z_dne,_ali_,risto,nega_,_drža,držav,porab,_član,_upor,upora,_bolg,anje_,_pogo,_romu,romun,_svet,določ,a_in_,_dolo,_pril,člani,lanic,skupn,stavk,lednj,_skle,prilo,_skup,itev_,_kot_,_ki_j,tavka,odlag,kater,_ured,_ki_s,topa_,avka_,ostop,skih_,uredb,anju_,_in_s,sklep,_in_o,_v_sk,člena,pomoč
+     ---- 9 BG, nbdoc:1000,_или_,е_на_,ните_,а_на_,_пред,и_от_,ите_с,_коит,които,оито_,_на_т,_друг,ение_,и_за_,та_на,_при_,а_пре,то_на,о_на_,стта_,_на_с,_общн,общно,бщнос,щност,ностт,остта,и_на_,_като,като_,ането,нето_,_на_п,_прод,ките_,не_на,ията_,ване_,произ,_прил,ения_,а_от_,рани_,_годи,ителн,а_се_,ето_н,а_да_,_след,стран
+     ---- 10 EN, nbdoc:1000,n_the,_and_,_of_t,the_c,_shal,shall,hall_,of_th,e_of_,f_the,_with,the_f,in_pä,on_of,to_th,_may_,ed_in,_to_t,s_of_,d_to_,_from,ion_o,o_the,from_,r_the,he_co,ed_to,the_a,with_,_not_,membe,blish,_of_a,the_p,c_of_,the_e,ber_s,_coun,ed_by,latio,t_of_,r_sta,_by_t,the_d,the_m,owing,_meas,measu,easur,asure
+     ---- 11 SV, nbdoc:1000,_och_,_för_,skall,kall_,_av_d,_från,från_,av_de,till_,_får_,_till,enlig,n_och,erna_,_att_,_enli,anslu,iska_,ingar,ande_,_före,g_av_,v_den,tillä,r_av_,s_för,ighet,_över,n_av_,_vid_,en_oc,_ansl,nslut,_i_fö,n_för,inte_,_följ,illäm,llämp,r_för,_föro,föror,jande,emens,ng_av,örord,följa,öljan,ljand,tione
+     ---- 12 NL, nbdoc:1000,_van_,_het_,_voor,van_d,_word,_aan_,_met_,voor_,n_het,elijk,elen_,arije,_een_,n_en_,oor_d,rije_,n_toe,n_de_,n_van,lijk_,_door,_zijn,enië_,lidst,idsta,wordt,ordt_,zijn_,g_van,_tot_,_dat_,_lids,an_de,orden,door_,_niet,_roem,roeme,ereen,volge,_onde,maatr,aatre,atreg,trege,ng_va,veree,n_wor,van_b,_uit_
+     ---- 13 SK, nbdoc:1000,_ktor,_štát,_pre_,_ako_,ovani,odsek,_aleb,alebo,lebo_,riade,iaden,dnuti,spolo,poloč,ristú,istúp,bdobi,stúpe,túpen,_ú_v_,ú_v_e,lade_,uróps,rópsk,_sa_v,opatr,patre,atren,_odse,skej_,vania,dseku,_prij,_príl,prílo,ríloh,nutie,utie_,vanie,enej_,_príp,adeni,_zmlu,zmluv,smern,ktorý,_môže,môže_,_prís,ýchto
+     ---- 14 FR, nbdoc:1000,_les_,ion_d,_et_d,dans_,_est_,_une_,_au_p,arie_,e_et_,_dans,_aux_,ique_,_à_l_,_et_l,ans_l,n_et_,de_l_,ant_l,_pour,_qui_,par_l,e_du_,s_et_,_à_la,pour_,_état,à_la_,_sur_,on_de,la_ré,_l_ar,_d_un,raphe,_adhé,adhés,dhési,hésio,ésion,_visé,_cett,cette,rouma,_sont,sont_,_du_c,onsei,nseil,ions_,_roum,_des_
+     ---- 15 CS, nbdoc:999,_pro_,_stát,ních_,_kter,nebo_,vání_,e_dne,ního_,_nebo,ízení,ování,stavc,ství_,ující,_ze_d,ze_dn,jící_,omise,řízen,ající,_přij,zení_,_před,okud_,_část,aříze,těcht,ěchto,spole,poleč,_poku,pokud,tření,ření_,odle_,_přis,opatř,patře,atřen,_smlo,smlou,mlouv,stoup,přist,řisto,istou,_příl,přílo,tavci,_může
+     ---- 16 FI, nbdoc:1000,n_ja_,taan_,päivä,assa_,iden_,_seur,seura,liitt,euraa,isen_,uraav,isest,istä_,an_ja,tään_,ksen_,rian_,n_lii,_päiv,perus,essä_,arian,_tai_,_peru,määrä,kuuta,erust,jäsen,tettu,voima,_yhte,neuvo,sesti,_muka,uuta_,_jäse,valti,altio,sovel,vien_,ettu_,allas,_tuhk,tuhka,uhka-,tymis,sopim,opimu,llas_,yhtei
+     ---- 17 PT, nbdoc:1000,ação_,_com_,ção_d,_não_,ções_,_uma_,ão_de,s_em_,s_da_,ência,_da_a,_romé,romén,oméni,ménia,o_do_,adesã,desão,e_os_,ição_,dade_,énia_,o_da_,a_da_,o_em_,esão_,ho_de,_aos_,ionai,rtigo,os_e_,_pelo,o_n_o,e_um_,ssão_,idade,_deve,ações,ulame,issão,o_que,artig,belec,ões_d,onsel,nselh,selho,elho_,_ao_p,missã
+     ---- 18 IT, nbdoc:1000,_dell,a_di_,o_di_,e_di_,i_di_,ioni_,_nell,sono_,zione,_che_,zioni,azion,ione_,_dall,_nel_,_dei_,iglio,_sono,_di_c,lla_c,_di_a,izion,_per_,segue,o_il_,_di_s,dalla,_dal_,gli_a,eguen,onsig,nsigl,sigli,_e_la,_gli_,guent,adesi,desio,glio_,a_e_l,icolo,tato_,_di_p,dell_,ato_i,_non_,per_i,o_nel,_cui_,_di_t
+     ---- 19 ES, nbdoc:1000,_los_,_las_,n_el_,ción_,o_en_,a_el_,_el_p,ación,iones,iembr,sión_,ión_d,ón_de,_a_la,_con_,ia_y_,_el_c,onsej,nsejo,e_los,_en_e,cione,ablec,sejo_,_ruma,ruman,r_el_,en_el,de_lo,mient,_y_de,e_el_,ales_,n_la_,iento,umaní,manía,_miem,miemb,_el_d,_del_,idad_,_el_t,esión,podrá,ones_,_artí,artíc,rtícu,tícul
+     ---- 20 DA, nbdoc:1000,_til_,n_og_,_fra_,iske_,delse,g_af_,en_og,e_af_,erne_,skal_,_rumæ,rumæn,umæni,mænie,ænien,_af_d,inger,r_og_,_anve,anven,nvend,_ikke,_af_s,_og_d,_ved_,_og_a,_stk_,r_der,r_er_,er_og,holde,følge,_af_e,_følg,n_af_,ølgen,l_af_,_og_r,elses,lder_,lige_,r_af_,af_de,ng_af,hold_,else_,for_d,emmel,sætte,andle
+     ---- 21 RO, nbdoc:537,ilor_,edži_,e_în_,care_,_care,_în_c,_aces,acest,iile_,area_,ului_,_și_a,entul,ă_și_,i_și_,_sau_,ționa,ntul_,elor_,ntru_,pentr,ează_,ități,erea_,_pent,_părț,părți,itate,rezen,privi,entru,tului,i_în_,rilor,țiile,te_în,i_de_,ezent,siliu,_sunt,sunt_,izați,_și_c,ă_în_,onsil,nsili,nizaț,_acor,acord,oate_
+
+
 
 La mise en production est complétée par:
 
