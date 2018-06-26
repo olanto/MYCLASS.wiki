@@ -40,20 +40,10 @@ En ouvrant le projet `myclass` dans votre IDE. vous trouverez le code associé �
 
 Dans le paramétrage, nous indiquons un fichier qui contient les mots outils 
 
-       IDX_DONTINDEXTHIS = SenseOS.getMYCLASS_ROOT()+ "MYCLASS_MODEL/config/dontindexthiswords.txt";
+       WORD_MAXBIT = 21; // to have more terms
+       IDX_DONTINDEXTHIS = SenseOS.getMYCLASS_ROOT()+ "MYCLASS_MODEL/config/dontindexthiswords_EMPTY.txt";
 
-Le tokeniser est modifié pour ne pas indexer les balises mais seulement les textes.
-
-           while (!(Character.isLetter((char) c)) && (c != EOF)) {  // skip non letter
-                if ((char) c == '<') { // skip tag
-                    while ((c != EOF) && ((char) c != '>')) {
-                        c = a.in.read();
-                        a.poschar++;
-                    }
-                }
-                c = a.in.read();
-                a.poschar++;
-            }
+Le tokeniser est modifié indexer le caractère souligné _ .
 
 La structure de dossier doit exister avant l'indexation. 
  
@@ -66,12 +56,11 @@ Nous avons vu plus haut que le programme `CreateIndexForCat` va effectuer l'inde
 Dans le log, on trouve les statistiques suivantes:
 
      STATISTICS global:
-     wordmax: 262144, wordnow: 178462, used: 68%
-     documax: 262144, docunow: 75251, used: 28%
-     docIdx: 75251 docValid: 75251, valid: 100%
-     totidx: 0
+     wordmax: 2097152, wordnow: 993631, used: 47%
+     documax: 262144, docunow: 21539, used: 8%
+     docIdx: 21539 docValid: 21539, valid: 100%
 
-Dans notre cas, 178462 mots différents pour 75251 documents.
+Dans notre cas, 993631 mots différents pour 21539 documents. (Rappelons que la version avec les mots avaient 401448 mots différents)
 
 ## Premier entrainement et test
 
