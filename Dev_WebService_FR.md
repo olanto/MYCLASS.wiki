@@ -152,6 +152,64 @@ le dossier  `mnn` contient les fichiers suivants
 
 Le fichier .rmnn est assez volumineux. Sa taille est le produit du nombre de features par le total des classes du HNN. Mais après la compression, il peut être supprimé.
 
+## application utilisant le HNN
+
+Pour cela nous utilisons une classe (`classify`) qui permet d'utiliser le classifieur.
+L'initialisation demande d'accéder à l'index pour identifier les termes avec les mêmes numéros et d'ouvrir le HNN. Le fichier produit .mnn est utilisé. On doit impérativement indiquer le même nombre de classe maximum. 
+Le processus de classification se décompose en:
+
+- Initialier le HNN.
+- Parser le document à classifier (construire le BOW du document)
+- Classifier le document.
+
+La méthode que nous allons utiliser est `advise(text)`.
+
+    public static String advise(String p) {
+        init();
+        ClassifierRequest rq = parse(Sentence2Ngram(p, 5) + ".", "3");
+        return guess(rq, "", "2");
+    }
+
+Le programme de test est le suivant:
+
+    public class FilteringAll {
+
+    public static void main(String[] args) {
+        msg("init clssifier ...");
+        Classify.init();
+        classifyAFile(SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/langdetectngram/TestFR1000.txt",
+                SenseOS.getMYCLASS_ROOT() + "MYCLASS_MODEL/sample/langdetectngram/TestFR1000results.txt", "UTF-8"
+        );
+        msg("end ...");
+    }
+
+    private static void classifyAFile(String f, String fo, String IDX_MFL_ENCODING) {
+        try {
+            InputStreamReader isr = new InputStreamReader(new FileInputStream(f), IDX_MFL_ENCODING);
+            BufferedReader fin = new BufferedReader(isr, 1000000);
+            OutputStreamWriter result = new OutputStreamWriter(new FileOutputStream(fo), IDX_MFL_ENCODING);
+            msg(f + ":open in: " + IDX_MFL_ENCODING);
+            String w = fin.readLine();
+
+            while (w != null) {
+                result.write("\n-----------------------------\n" + w + "\n" + Classify.advise(w) + "\n");
+                w = fin.readLine();
+            }  // while
+            fin.close();
+            result.close();
+        } catch (IOException e) {
+            error("IO error", e);
+        }
+    }
+    }
+
+La classification attendue pour le document est `B60G17/0162`. On voit que l'on a testé toutes les possibilités de classification.
+
+En exécutant le programme on obtient les résultats suivant:
+
+
+Chaque test montre trois prédictions. Pour chaque prédiction, nous avons le symbole de la classe ainsi que le score associé à la classe. Au dessus de 1000 est considéré statisiquement comme un bon score. Le score peut être associé à la confiance dans la prédiction.
+
 
 
 
