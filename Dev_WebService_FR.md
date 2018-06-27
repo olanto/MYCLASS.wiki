@@ -170,7 +170,7 @@ La méthode que nous allons utiliser est `advise(text)`.
         return guess(rq, "", "2");
     }
 
-Le programme de test est le suivant:
+Le programme de test `FilteringAll` est le suivant:
 
 Il permet de lire un fichier et pour chaque ligne de proposer 3 prédictions de langues (avec un score)
 
@@ -207,43 +207,64 @@ Il permet de lire un fichier et pour chaque ligne de proposer 3 prédictions de 
 
 En exécutant le programme on obtient les résultats suivant:
 
------------------------------
-relativo a las condiciones y al procedimiento de admisión de la República de Bulgaria y de Rumanía a la Unión Europea.
-ok Classifier.guess
-  choice:1, ES, 2110.32177734375
-  choice:2, RO, 821.8032836914062
-  choice:3, DA, 771.8440551757812
------------------------------
-Bulgarian tasavallan ja Romanian Euroopan unioniin liittymistä koskevista ehdoista ja menettelyistä.
-ok Classifier.guess
-  choice:1, FI, 2060.143310546875
-  choice:2, RO, 709.693603515625
-  choice:3, DA, 666.5216064453125
------------------------------
-bon.
-ok Classifier.guess
-  choice:1, HU, 1000.0
-  choice:2, ET, 1000.0
-  choice:3, PL, 1000.0
------------------------------
-hello.
-ok Classifier.guess
-  choice:1, DA, 943.3963012695312
-  choice:2, FI, 839.6194458007812
-  choice:3, SV, 792.0938720703125
------------------------------
-bonne année.
-ok Classifier.guess
-  choice:1, FR, 1061.0445556640625
-  choice:2, RO, 946.1441040039062
-  choice:3, IT, 924.0783081054688
------------------------------
-bonnes vacances.
-ok Classifier.guess
-  choice:1, RO, 941.1463012695312
-  choice:2, FR, 925.3250122070312
-  choice:3, DA, 870.7539672851562
+     -----------------------------
+     relativo a las condiciones y al procedimiento de admisión de la República de Bulgaria y de Rumanía a la Unión Europea.
+     ok Classifier.guess
+       choice:1, ES, 2110.32177734375
+       choice:2, RO, 821.8032836914062
+       choice:3, DA, 771.8440551757812
+     -----------------------------
+     Bulgarian tasavallan ja Romanian Euroopan unioniin liittymistä koskevista ehdoista ja menettelyistä.
+     ok Classifier.guess
+       choice:1, FI, 2060.143310546875
+       choice:2, RO, 709.693603515625
+       choice:3, DA, 666.5216064453125
+     -----------------------------
+     bon.
+     ok Classifier.guess
+       choice:1, HU, 1000.0
+       choice:2, ET, 1000.0
+       choice:3, PL, 1000.0
+     -----------------------------
+     hello.
+     ok Classifier.guess
+       choice:1, DA, 943.3963012695312
+       choice:2, FI, 839.6194458007812
+       choice:3, SV, 792.0938720703125
+     -----------------------------
+     bonne année.
+     ok Classifier.guess
+       choice:1, FR, 1061.0445556640625
+       choice:2, RO, 946.1441040039062
+       choice:3, IT, 924.0783081054688
+     -----------------------------
+     bonnes vacances.
+     ok Classifier.guess
+       choice:1, RO, 941.1463012695312
+       choice:2, FR, 925.3250122070312
+       choice:3, DA, 870.7539672851562
 
-On peut constater que le résultat est largement dépendant de la 
+On peut constater que le résultat est largement dépendant de la longueur des phrases.
+
+## Vérifier l'impact de la longueur de la phrase sur la précision
+
+Pour cela, nous allons modifier notre programme de test et ajouter une méthode pour retourner les résultats de façon à les intégrer dans un tableur. Pour chaque phrase à tester, nous faisons un test avec 8, 16, 32, 64, 128, 256, 512 caractères. 
+
+                result.write(count + Classify.adviseTabulation(w.substring(0, Math.min(w.length(), 8)) + "."));
+                result.write(Classify.adviseTabulation(w.substring(0, Math.min(w.length(), 16)) + "."));
+                result.write(Classify.adviseTabulation(w.substring(0, Math.min(w.length(), 32)) + "."));
+                result.write(Classify.adviseTabulation(w.substring(0, Math.min(w.length(), 64)) + "."));
+                result.write(Classify.adviseTabulation(w.substring(0, Math.min(w.length(), 128)) + "."));
+                result.write(Classify.adviseTabulation(w.substring(0, Math.min(w.length(), 256)) + "."));
+                result.write(Classify.adviseTabulation(w.substring(0, Math.min(w.length(), 512)) + ".") + "\n");
+
+Le test est composé de 1000 résumés de brevets en français.
+
+Le résultat du test est retourné dans un fichier que l'on peut importer dans Excel. On obtient les résultats suivant:
+
+![FR1000](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/FR1000dectet.png)
+
+
+
 
 
