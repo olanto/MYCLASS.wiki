@@ -264,6 +264,12 @@ Le résultat du test est retourné dans un fichier que l'on peut importer dans E
 
 ![FR1000](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/FR1000dectet.png)
 
+On peut répéter le travail avec d'autres langues. Pour obtenir une meilleure précsion cela vaut aussi la peine de rajouter des phrases qui proviennent d'autres domaines (journaux, mail, ...). Il faut aussi faire une comparaison entre mots et n-gram et peut-être faire un mixte des deux.
+
+## comment faire un Web Service
+
+
+
 
 
 
