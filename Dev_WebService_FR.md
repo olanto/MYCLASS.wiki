@@ -345,6 +345,20 @@ On peut utiliser la page suivante pour faire des appels:
     </body>
     </html>
 
+la page html ressemble à:
 
+![htmlpage](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/htmlpage.png)
 
+la résultat html ressemble à:
 
+![htmlresult](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/htmlresult.png)
+
+## résumé
+
+Nous avons vu:
+
+- comment utiliser les n-gram pour le parsing.
+- Comment construire et stocker le HNN
+- Comment écrire un WebService
+
+Dans l'exemple suivant, nous allons voir comment le déployer sur un Raspberry Pi ([Raspberry Pi](Raspi_FR)).
