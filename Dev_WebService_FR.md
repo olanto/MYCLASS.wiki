@@ -284,16 +284,43 @@ Nous avons décider de garder trois paramètres pour le WS:
 
 Le projet consiste essentiellement à mettre au format xml les entrées et les retours.
 
-On a les packages suivant;
+On a les packages suivant:
 
-* org.olanto.myclass.client.detect: des exemples de clients appelant le WebService.
+- org.olanto.myclass.client.detect: des exemples de clients appelant le WebService.
+- org.olanto.myclass.core.detect: la classification 
+- org.olanto.myclass.detect: la gestion des protocoles d'appels
+- org.olanto.myclass.web.detect: un exemple d'appel depuis une page html
 
-* * a
+La compilation du projet produit un fichier `languagedetect.war` qu'il faut déployer dans Tomcat.
 
-* * a
+On peut utiliser directement une url pour tester le service. Par exemple:
 
-*  org.olanto.myclass.core.detect: la classification 
-*  org.olanto.myclass.detect: la gestion des protocoles d'appels
-*  org.olanto.myclass.web.detect: un exemple d'appel depuis une page html
+     http://localhost:8080/languagedetect/detect?content=culture des épinards
+
+doit renvoyer:
+
+     <?xml version="1.0"?>
+     <predictions>
+     <msg>ok</msg>
+     <prediction>
+          <rank>1</rank>
+          <category>FR</category>
+          <score>1154</score>
+     </prediction>
+     <prediction>
+          <rank>2</rank>
+          <category>RO</category>
+          <score>901</score>
+     </prediction>
+     <prediction>
+          <rank>3</rank>
+          <category>DA</category>
+          <score>873</score>
+     </prediction>
+     </predictions>
+
+
+
+
 
 
