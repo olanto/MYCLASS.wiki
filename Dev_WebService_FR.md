@@ -278,9 +278,9 @@ Nous avons décider de garder trois paramètres pour le WS:
           <key>DEMO</key>
      </detect>
 
-- **content ** un champ obligatoire: le texte dont on doit prédire la langue.
-- **numberofpredictions **: le nombre de prédictions
-- **key**: un paramèter permettant de mettre une clé d'identification (pas utilisé)
+- **content** un champ obligatoire: le texte dont on doit prédire la langue.
+- **numberofpredictions** : le nombre de prédictions
+- **key** : un paramèter permettant de mettre une clé d'identification (pas utilisé)
 
 Le projet consiste essentiellement à mettre au format xml les entrées et les retours.
 
