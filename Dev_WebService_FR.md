@@ -268,9 +268,28 @@ On peut répéter le travail avec d'autres langues. Pour obtenir une meilleure p
 
 ## comment faire un Web Service
 
+Nous allons utiliser le framework Jersey pour créer le WebService. Tout le projet est dans `languagedetect`
 
+Nous avons décider de garder trois paramètres pour le WS:
 
+     <detect>
+          <content>Ceci est un texte en langue?</content>
+          <numberofpredictions>3</numberofpredictions>
+          <key>DEMO</key>
+     </detect>
 
+- **content ** un champ obligatoire: le texte dont on doit prédire la langue.
+- **numberofpredictions **: le nombre de prédictions
+- **key**: un paramèter permettant de mettre une clé d'identification (pas utilisé)
 
+Le projet consiste essentiellement à mettre au format xml les entrées et les retours.
+
+On a les packages suivant;
+
+- org.olanto.myclass.client.detect: des exemples de clients appelant le WebService.
+-- asdfasdf
+- org.olanto.myclass.core.detect: la classification 
+- org.olanto.myclass.detect: la gestion des protocoles d'appels
+- org.olanto.myclass.web.detect: un exemple d'appel depuis une page html
 
 
