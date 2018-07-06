@@ -287,7 +287,9 @@ Le projet consiste essentiellement à mettre au format xml les entrées et les r
 On a les packages suivant;
 
 - org.olanto.myclass.client.detect: des exemples de clients appelant le WebService.
+
 -- asdfasdf
+
 - org.olanto.myclass.core.detect: la classification 
 - org.olanto.myclass.detect: la gestion des protocoles d'appels
 - org.olanto.myclass.web.detect: un exemple d'appel depuis une page html
