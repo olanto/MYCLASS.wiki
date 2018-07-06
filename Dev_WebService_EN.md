@@ -116,17 +116,17 @@ The start of production is completed by:
 - publication of the classifier with a WebService
 - development of client applications.
 
-## Calculer le HNN
+## Calculate the HNN
 
-Le programme à utiliser pour faire le training et le test est `BuildMNN`.
+The program to use for training and testing is `BuildMNN`.
 
-L'ensemble des paramètres est décrit dans [Paramètres pour construire la hiérarchie des classifieurs](BuildMNN_annexe). Dans notre cas, le nombre total de réseaux est 1 et le nombre de catégories est 22
+The set of parameters is described in [Parameters to build the hierarchy of classifiers] (BuildMNN_annex). In our case, the total number of networks is 1 and the number of categories is 22
 
-Par convention, les structures sont dans le dossier `data`. Le projet `myfirst` contient un dossier `mnn` qui contiendra le résultat des calculs.
+By convention, structures are in the `data` folder. The `myfirst` project contains a` mnn` folder which will contain the result of the calculations.
 
-Exécutons le programme.
+Let's run the program.
 
-Le log enregistre la construction de tous les NN. La fin du log doit ressembler à ceci
+The log records the construction of all NNs. The end of the log should look like this
 
      recording NN: 2. @0
      START [2018/06/26 14:28:03] : compress MNN file
@@ -139,27 +139,27 @@ Le log enregistre la construction de tous les NN. La fin du log doit ressembler 
      On y voit l'enregistrement du dernier NN (`7.C09G @706`), la compression des NN. 
      Un résumé des ressources utilisées `#NN:707#NN-cat:8977` soit 707 NN et un total de 8977 classes.
 
-## les fichiers du HNN
+## the HNN files
 
-le dossier  `mnn` contient les fichiers suivants
+the `mnn` folder contains the following files
 
-- `langdetectngram.mnn` (6M) : le fichier donnant toutes informations sur tous les NN de la hiérarachie.
-- `langdetectngram.cmnn` (2M) : le fichier compressé de tous les NN.
-- `langdetectngram.rmnn` (3M) : le fichier intermédiaire de travail pour contruire tous les NN.
+- `langdetectngram.mnn` (6M): the file giving all information on all the NN of the hierarachy.
+- `langdetectngram.cmnn` (2M): the compressed file of all NNs.
+- `langdetectngram.rmnn` (3M): the intermediate working file to build all NNs.
 
-Le fichier .rmnn est assez volumineux. Sa taille est le produit du nombre de features par le total des classes du HNN. Mais après la compression, il peut être supprimé.
+The .rmnn file is quite large. Its size is the product of the number of features by the total classes of the HNN. But after compression, it can be deleted.
 
-## application utilisant le HNN
+## application using the HNN
 
-Pour cela nous utilisons une classe (`classify`) qui permet d'utiliser le classifieur.
-L'initialisation demande d'accéder à l'index pour identifier les termes avec les mêmes numéros et d'ouvrir le HNN. Le fichier produit .mnn est utilisé. On doit impérativement indiquer le même nombre de classe maximum. 
-Le processus de classification se décompose en:
+For that we use a classify which allows to use the classifier.
+Initialization requests access to the index to identify terms with the same numbers and to open the HNN. The .mnn product file is used. It is imperative to indicate the same maximum class number.
+The classification process is broken down into:
 
-- Initialier le HNN.
-- Parser le document à classifier (construire le BOW du document)
-- Classifier le document.
+- Initialize the HNN.
+- Parser the document to classify (build the BOW of the document)
+- Classify the document.
 
-La méthode que nous allons utiliser est `advise(text)`.
+The method we will use is advise (text).
 
     public static String advise(String p) {
         init();
@@ -167,9 +167,9 @@ La méthode que nous allons utiliser est `advise(text)`.
         return guess(rq, "", "2");
     }
 
-Le programme de test `FilteringAll` est le suivant:
+The test program `FilteringAll` is as follows:
 
-Il permet de lire un fichier et pour chaque ligne de proposer 3 prédictions de langues (avec un score)
+It allows to read a file and for each line to propose 3 predictions of languages (with a score)
 
     public class FilteringAll {
 
@@ -202,7 +202,7 @@ Il permet de lire un fichier et pour chaque ligne de proposer 3 prédictions de 
     }
     }
 
-En exécutant le programme on obtient les résultats suivant:
+By executing the program we obtain the following results:
 
      -----------------------------
      relativo a las condiciones y al procedimiento de admisión de la República de Bulgaria y de Rumanía a la Unión Europea.
@@ -241,11 +241,11 @@ En exécutant le programme on obtient les résultats suivant:
        choice:2, FR, 925.3250122070312
        choice:3, DA, 870.7539672851562
 
-On peut constater que le résultat est largement dépendant de la longueur des phrases.
+It can be seen that the result is largely dependent on the length of sentences.
 
-## Vérifier l'impact de la longueur de la phrase sur la précision
+## Check the impact of sentence length on accuracy
 
-Pour cela, nous allons modifier notre programme de test et ajouter une méthode pour retourner les résultats de façon à les intégrer dans un tableur. Pour chaque phrase à tester, nous faisons un test avec 8, 16, 32, 64, 128, 256, 512 caractères. 
+For that, we will modify our test program and add a method to return the results so as to integrate them into a spreadsheet. For each sentence to be tested, we do a test with 8, 16, 32, 64, 128, 256, 512 characters.
 
                 result.write(count + Classify.adviseTabulation(w.substring(0, Math.min(w.length(), 8)) + "."));
                 result.write(Classify.adviseTabulation(w.substring(0, Math.min(w.length(), 16)) + "."));
@@ -255,19 +255,19 @@ Pour cela, nous allons modifier notre programme de test et ajouter une méthode 
                 result.write(Classify.adviseTabulation(w.substring(0, Math.min(w.length(), 256)) + "."));
                 result.write(Classify.adviseTabulation(w.substring(0, Math.min(w.length(), 512)) + ".") + "\n");
 
-Le test est composé de 1000 résumés de brevets en français.
+The test is composed of 1000 patent summaries in French.
 
-Le résultat du test est retourné dans un fichier que l'on peut importer dans Excel. On obtient les résultats suivant:
+The test result is returned to a file that can be imported into Excel. The following results are obtained:
 
 ![FR1000](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/FR1000dectet.png)
 
-On peut répéter le travail avec d'autres langues. Pour obtenir une meilleure précsion cela vaut aussi la peine de rajouter des phrases qui proviennent d'autres domaines (journaux, mail, ...). Il faut aussi faire une comparaison entre mots et n-gram et peut-être faire un mixte des deux.
+We can repeat the work with other languages. To obtain a better precison, it is also worthwhile to add sentences that come from other domains (newspapers, mail, ...). One must also make a comparison between words and n-gram and perhaps make a mix of both.
 
-## comment faire un Web Service
+## how to make a Web Service
 
-Nous allons utiliser le framework Jersey pour créer le WebService. Tout le projet est dans `languagedetect`
+We will use the Jersey framework to create the WebService. The whole project is in `languagedetect`
 
-Nous avons décider de garder trois paramètres pour le WS:
+We decided to keep three parameters for the WS:
 
      <detect>
           <content>Ceci est un texte en langue?</content>
@@ -275,26 +275,26 @@ Nous avons décider de garder trois paramètres pour le WS:
           <key>DEMO</key>
      </detect>
 
-- **content** un champ obligatoire: le texte dont on doit prédire la langue.
-- **numberofpredictions** : le nombre de prédictions
-- **key** : un paramèter permettant de mettre une clé d'identification (pas utilisé)
+- **content** a mandatory field: the text whose language is to be predicted.
+- **numberofpredictions**: the number of predictions
+- **key**: a parameter allowing to put an identification key (not used)
 
-Le projet consiste essentiellement à mettre au format xml les entrées et les retours.
+The project essentially consists of putting the entries and returns in xml format.
 
-On a les packages suivant:
+We have the following packages:
 
-- org.olanto.myclass.client.detect: des exemples de clients appelant le WebService.
-- org.olanto.myclass.core.detect: la classification 
-- org.olanto.myclass.detect: la gestion des protocoles d'appels
-- org.olanto.myclass.web.detect: un exemple d'appel depuis une page html
+- org.olanto.myclass.client.detect: examples of clients calling the WebService.
+- org.olanto.myclass.core.detect: the classification
+- org.olanto.myclass.detect: call protocol management
+- org.olanto.myclass.web.detect: an example of a call from an html page
 
-La compilation du projet produit un fichier `languagedetect.war` qu'il faut déployer dans Tomcat.
+Compiling the project produces a `languagedetect.war` file that must be deployed in Tomcat.
 
-On peut utiliser directement une url pour tester le service. Par exemple:
+One can directly use an url to test the service. For example:
 
      http://localhost:8080/languagedetect/detect?content=culture des épinards
 
-doit renvoyer:
+must return:
 
      <?xml version="1.0"?>
      <predictions>
@@ -316,7 +316,7 @@ doit renvoyer:
      </prediction>
      </predictions>
 
-On peut utiliser la page suivante pour faire des appels:
+You can use the following page to make calls:
 
     <html>
     <head>
@@ -342,20 +342,20 @@ On peut utiliser la page suivante pour faire des appels:
     </body>
     </html>
 
-la page html ressemble à:
+the html page looks like:
 
 ![htmlpage](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/htmlpage.png)
 
-la résultat html ressemble à:
+the reult page looks like:
 
 ![htmlresult](https://github.com/olanto/EDUCATION/blob/master/imageMYCLASS/htmlresult.png)
 
-## résumé
+## abstract
 
-Nous avons vu:
+We saw:
 
-- comment utiliser les n-gram pour le parsing.
-- Comment construire et stocker le HNN
-- Comment écrire un WebService
+- how to use n-gram for parsing
+- How to build and store the HNN
+- How to write a WebService
 
-Dans l'exemple suivant, nous allons voir comment le déployer sur un Raspberry Pi ([Raspberry Pi](Raspi_FR)).
+In the following example, we will see how to deploy it on a Raspberry Pi ([Raspberry Pi](Raspi_EN)).
